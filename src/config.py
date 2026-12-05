@@ -19,24 +19,44 @@ from dotenv import load_dotenv
 # 项目根目录（本文件位于 src/ 下，向上一级即为项目根目录）
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-# 从项目根目录的 .env 文件加载环境变量（DeepSeek 密钥与接口地址）
+# 从项目根目录的 .env 加载环境变量（本地开发）
 load_dotenv(BASE_DIR / ".env")
 
+
+def _read_setting(name: str) -> str | None:
+    """先读环境变量 / .env，再读 Streamlit Secrets（云端部署用）。"""
+    value = os.getenv(name)
+    if value and str(value).strip():
+        return str(value).strip()
+    try:
+        import streamlit as st
+
+        if name in st.secrets:
+            secret_value = st.secrets[name]
+            if secret_value is not None and str(secret_value).strip():
+                return str(secret_value).strip()
+    except Exception:
+        # 非 Streamlit 运行环境，或尚未配置 secrets
+        pass
+    return None
+
+
 # DeepSeek API 密钥：只用于调用对话模型 deepseek-chat（嵌入在本地完成，不走此密钥）
-DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY")
-if not DEEPSEEK_API_KEY or not DEEPSEEK_API_KEY.strip():
+DEEPSEEK_API_KEY = _read_setting("DEEPSEEK_API_KEY")
+if not DEEPSEEK_API_KEY:
     raise ValueError(
-        "未检测到有效的 DEEPSEEK_API_KEY。"
-        "请在项目根目录的 .env 文件中填写你的 DeepSeek API 密钥后再运行程序。"
-    )
+        "Missing DEEPSEEK_API_KEY. "
+        "Set it in local .env, or in Streamlit Cloud Secrets."
+    )  # 未检测到有效的 DEEPSEEK_API_KEY
 
 # DeepSeek OpenAI 兼容接口地址，例如 https://api.deepseek.com/v1
-DEEPSEEK_BASE_URL = os.getenv("DEEPSEEK_BASE_URL")
-if not DEEPSEEK_BASE_URL or not DEEPSEEK_BASE_URL.strip():
+DEEPSEEK_BASE_URL = _read_setting("DEEPSEEK_BASE_URL")
+if not DEEPSEEK_BASE_URL:
     raise ValueError(
-        "未检测到有效的 DEEPSEEK_BASE_URL。"
-        "请在项目根目录的 .env 文件中设置接口地址，例如 https://api.deepseek.com/v1。"
-    )
+        "Missing DEEPSEEK_BASE_URL. "
+        "Set it in local .env, or in Streamlit Cloud Secrets "
+        "(e.g. https://api.deepseek.com/v1)."
+    )  # 未检测到有效的 DEEPSEEK_BASE_URL
 
 # ---------------------------------------------------------------------------
 # 模型相关配置

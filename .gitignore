@@ -2,6 +2,7 @@
 .env
 .env.*
 !.env.example
+_push_once.ps1
 
 # Python
 __pycache__/

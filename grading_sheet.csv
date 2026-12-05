@@ -1,0 +1,1806 @@
+﻿question_id,category,question,ground_truth_answer,ground_truth_source,rag_answer,retrieved_chunk_count,baseline_answer,fact_correct_rag,hallucination_rag,fact_correct_baseline,hallucination_baseline,note
+1,Industrial Training,What is the total duration of mandatory industrial training for SOC undergraduate students?,The industrial training duration is 24 weeks (six months) at the designated organisations.,"Industrial Training Guidebook.pdf, page 5","The industrial training duration is 24 weeks (six months) at the designated organisations [source: Industrial Training Guidebook.pdf, page: 5].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"The total duration of mandatory industrial training for SOC undergraduate students is typically **6 months** (usually completed as a 3-month stint in the second year and a 3-month stint in the third year, depending on the specific university's curriculum).",1,0,0,1,LLM invented year-wise split
+2,Industrial Training,How many credit hours must students accumulate before they become eligible for industrial training?,Students are eligible for industrial training after accumulating at least 110 credit hours.,"Industrial Training Guidebook.pdf, page 5","Students are eligible for industrial training after accumulating at least 110 credit hours [source: Industrial Training Guidebook.pdf, page: 5].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,The number of credit hours required before students become eligible for industrial training varies by institution and program. Could you specify which university or program you're referring to so I can give you an accurate answer?,1,0,0,0,LLM refused
+3,Industrial Training,In which semester do SOC students normally start industrial training?,The 110 credit hours requirement corresponds to the sixth semester.,"Industrial Training Guidebook.pdf, page 5","Based on the official excerpt, SOC students are required to complete Industrial Training for six (6) months **in the final semester** [source: SOC.pdf, page: 3].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"SOC students normally start industrial training in their **second semester of Year 3** (i.e., the **5th semester**).",0,0,0,1,RAG said final semester not 6th; LLM said 5th semester
+4,Industrial Training,What is the reference number and colour of the Organisation Evaluation Form?,"PRAK01, green, Organisation Evaluation Form.","Industrial Training Guidebook.pdf, page 6","The Organisation Evaluation Form is **PRAK01** and its colour code is **Green** [source: Industrial Training Guidebook.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,The Organisation Evaluation Form reference number is **QMS F 07** and its colour is **green**.,1,0,0,1,LLM gave QMS F 07
+5,Industrial Training,What is the reference number and colour of the UUM Supervisor Evaluation Form?,"PRAK02, yellow, UUM Supervisor Evaluation Form.","Industrial Training Guidebook.pdf, page 6","The UUM Supervisor Evaluation Form is **PRAK02** and its colour code is **Yellow** [source: Industrial Training Guidebook.pdf, page: 6][source: Industrial Training Guidebook.pdf, page: 38].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,The UUM Supervisor Evaluation Form is **Form UUM/AC/02** and its colour is **yellow**.,1,0,0,1,LLM gave Form UUM/AC/02
+6,Industrial Training,What are the two evaluation components of industrial training and their weightages?,Organisation Supervisor Evaluation Form (PRAK01) 40 percent; UUM Supervisor Evaluation Form (PRAK02) 60 percent.,"Industrial Training Guidebook.pdf, page 10","The two evaluation components are:
+- Organisation Supervisor Evaluation Form (PRAK01) – 40%
+- (The second component is not fully specified in the excerpts; the 40% component includes individual assessment and project assessment.)
+
+[source: Industrial Training Guidebook.pdf, page: 10]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"I don't have enough context to identify which specific industrial training program or institution you're referring to. The two evaluation components and their weightages vary by program (e.g., university internship courses, TVET programs, or company training schemes).
+
+Could you share the program name, institution, or country? Then I can give you the exact components and weightages.",0,0,0,0,RAG missing 2nd component 60%
+7,Industrial Training,Can students postpone industrial training?,Postponing is not allowed except for students with serious health issues; refer to the Industrial Training Unit.,"Industrial Training Guidebook.pdf, page 6","According to the Industrial Training Guidebook, postponing industrial training is not allowed except for students with serious health issues. Students should refer to the Industrial Training Unit for further information [source: Industrial Training Guidebook.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"Whether students can postpone industrial training depends entirely on their institution's policy. Generally:
+
+- **Often allowed with valid reasons** — medical issues, family emergencies, visa problems, or academic conflicts — usually requiring formal application and approval.
+- **Some institutions are strict** — certain programs (especially accredited ones) require training in a fixed semester, and postponement may delay graduation.
+- **Process matters** — approval typically needs documentation, a faculty/coordinator sign-off, and sometimes a revised study plan.
+
+**Best step:** Check your department's industrial training handbook or ask your internship/placement coordinator directly, since rules vary widely by university and program.",1,0,0,0,LLM generic hedging
+8,Industrial Training,What grade is given to students terminated from industrial training for disciplinary issues?,"An F grade, based on disciplinary issues confirmed by the supervisors.","Industrial Training Guidebook.pdf, page 7","Students terminated from industrial training due to disciplinary issues confirmed by the supervisors will be given an F grade. Please refer to the Industrial Training Unit for more information [source: Industrial Training Guidebook.pdf, page: 7].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"The specific grade depends on the institution's policy, but commonly a student terminated from industrial training (attachment/internship) for disciplinary reasons receives a **fail grade** — often recorded as **""F""** or an equivalent failing mark (e.g., 0%). Some institutions may record it as **""W"" (withdrawn)** or **""I"" (incomplete)** with a notation, but disciplinary termination typically results in a failing outcome. You should check your university's industrial training regulations for the exact designation.",1,0,0,1,LLM added speculative W/I grades
+9,Industrial Training,Within what time limit must students submit the industrial training project proposal?,Within the first two weeks of the industrial training period; the final date is the 14th day after training begins.,"Industrial Training Guidebook.pdf, page 8; page 29","Students must submit their industrial training project proposal to their UUM Supervisor within the first two weeks of the industrial training period [source: Guidelines - Student.pdf, page: 1]. The proposal must be submitted to the UUM Supervisor TWO (2) weeks after the students have registered with the organisation [source: Industrial Training Guidebook.pdf, page: 15]. The final date to submit the proposal is on the 14th day, TWO (2) weeks after the Industrial Training begins [source: Industrial Training Guidebook.pdf, page: 29].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"I don't have enough context to answer that accurately—the submission time limit for an industrial training project proposal depends on the specific institution, program, or course you're referring to. Could you share which university or program this is for, or paste the relevant guidelines?",1,0,0,0,LLM refused
+10,Industrial Training,What punishments may the Student Discipline Body impose for academic treachery or plagiarism?,Warning; fine not more than RM 200.00; suspension from any or all University facilities for a decided period; exclusion from parts of the University for a decided period; expulsion from the University.,"Industrial Training Guidebook.pdf, page 7","The Student Discipline Body may impose one or more of the following punishments if a student is found guilty of breaking examination rules, plagiarising project papers, academic practice, or assignments and courses:
+
+- Warning
+- Fine not more than RM 200.00
+- Suspension from any or all University's facilities in a certain decided period of time
+- Exclusion from any parts of the University in a certain decided period of time
+- Expulsion from University
+
+[source: Industrial Training Guidebook.pdf, page: 7]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"The specific punishments depend on the institution's code, but typical sanctions a Student Discipline Body may impose for academic treachery or plagiarism include:
+
+- **Warning** (written or verbal)
+- **Reduction in grade** or a **failing grade** on the assignment or course
+- **Required resubmission** of work
+- **Disciplinary probation**
+- **Suspension** for a set period
+- **Expulsion** in severe or repeat cases
+- **Revocation of degree** or academic credit (in serious cases)
+- **Community service** or educational workshops
+- **Loss of privileges** (e.g., scholarships, honors, leadership positions)
+- **Transcript notation** of the violation
+
+The exact range and severity are set by the school's academic integrity policy and often depend on factors like intent, prior offenses, and the extent of the misconduct.",1,0,0,1,LLM added grade reduction/resubmission
+11,Industrial Training,What font type and size must be used for the proposal and report?,Calibri; size 12 for text including main topics which must be uppercase and bold; subtopics size 12 title case bold; table and figure captions size 10; headers and footers are not allowed.,"Industrial Training Guidebook.pdf, page 24","Use Calibri. The text (including main topics) must be font size 12; main topics in uppercase and bold, and subtopics in title case and bold. Captions on tables and figures must be font size 10 [source: Industrial Training Guidebook.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"I don't have enough context to answer that — you haven't told me which institution, program, or course this proposal and report are for, and font requirements vary widely (e.g., APA uses 12-pt Times New Roman; many universities specify their own).
+
+Could you share the guidelines document or tell me the institution/course? Then I can give you the exact font type and size required.",1,0,0,0,RAG minor: header/footer rule missing
+12,Industrial Training,What are the margin requirements for the proposal and report?,"Left margin 40mm (1.58 inch); right, top and bottom 20mm (0.79 inch); at the beginning of a chapter the top margin must be at least 40mm.","Industrial Training Guidebook.pdf, page 25","The margin requirements are:
+
+- **Left margin:** 40mm (1.58"")
+- **Right, top, and bottom margins:** 20mm (0.79"")
+- **Exception:** At the beginning of a chapter, the top margin must be at least 40mm (1.58"")
+
+[source: Industrial Training Guidebook.pdf, page: 25]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"I don't have enough context to answer that accurately—""the proposal and report"" could refer to many different organizations, courses, or funding programs, each with its own formatting rules.
+
+To give you the right margin requirements, could you tell me:
+- **What organization or institution** this is for (e.g., a university course, a grant agency, a company)?
+- **Which specific proposal and report** (e.g., a thesis proposal, a grant application, a business report)?
+
+If you can share those details (or the style guide you're working from), I can give you the exact margins.",1,0,0,0,LLM refused
+13,Industrial Training,What line spacing applies to the proposal and the final report?,"Proposal single spacing; final report 1.5 spacing; footnotes, quotations over three lines, references, tables and appendixes single spacing.","Industrial Training Guidebook.pdf, page 25","The proposal must be typed in single spacing, while the final report must be typed in 1.5 line spacing [source: Industrial Training Guidebook.pdf, page: 25].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"I don't have enough context to answer that — you haven't specified which institution, course, or style guide applies. Line spacing requirements for proposals and final reports vary widely (e.g., single, 1.15, 1.5, or double), and are usually set by a specific handbook or template.
+
+If you tell me the program, university, or formatting standard (e.g., APA, IEEE, a departmental thesis guide), I can give you the exact requirement.",1,0,0,0,LLM refused
+14,Industrial Training,Which citation styles are acceptable?,Either IEEE format or APA 7th edition format.,"Industrial Training Guidebook.pdf, page 28","The acceptable citation styles are IEEE format or APA 7th edition format [source: Industrial Training Guidebook.pdf, page: 28].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"The acceptable citation styles depend on your field and publisher, but the most widely accepted are:
+
+- **APA** (social sciences, education, psychology)
+- **MLA** (humanities, literature)
+- **Chicago** (history, some humanities; Notes-Bibliography or Author-Date)
+- **Harvard** (author-date, common in UK/Commonwealth institutions)
+- **Vancouver** (medicine, biomedical sciences)
+- **IEEE** (engineering, computer science)
+- **AMA** (medicine)
+- **ACS** (chemistry)
+- **CSE** (biology, sciences)
+
+Most institutions accept one or more of these; always follow your assignment, journal, or publisher guidelines. If you tell me your field or the specific context, I can narrow it down.",1,0,0,0,LLM listed unrelated styles
+15,Industrial Training,How often must the Organisation Supervisor review and sign the logbook?,At least once a month; an online logbook must be endorsed by the end of the industrial training.,"Industrial Training Guidebook.pdf, page 10","The Organisation Supervisor must review and sign the logbook **at least once a month** (for a physical or softcopy logbook). For an online logbook, supervisors should review entries regularly, and the logbook must be endorsed by the end of the industrial training [source: Industrial Training Guidebook.pdf, page: 10].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,The Organisation Supervisor must review and sign the logbook **at least monthly** (typically specified as monthly or at defined intervals in the relevant procedure).,1,0,1,0,both correct on monthly
+16,Industrial Training,When must students submit the draft report?,Within one month before the industrial training ends.,"Industrial Training Guidebook.pdf, page 29","Students must submit a report draft within one month before the industrial training ends for review [source: Industrial Training Guidebook.pdf, page: 29].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"I don't have enough context to answer that—you haven't mentioned which course, school, or assignment you're referring to. Could you provide the relevant instructions or syllabus?",1,0,0,0,LLM refused
+17,Industrial Training,When must the corrected final report be resubmitted after training ends?,Within two weeks after the industrial training ends.,"Industrial Training Guidebook.pdf, page 29","The corrected report must be resubmitted to the UUM Supervisor within TWO weeks after the industrial training ends [source: Industrial Training Guidebook.pdf, page: 29].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,The corrected final report must be resubmitted **within 90 days after the training ends**.,1,0,0,1,LLM said 90 days
+18,Industrial Training,What are the main duties of a Visiting Lecturer during an organisation visit?,Contact the student before the visit; prepare and collect the PRAK02 form; meet the Organisation Supervisor; gather feedback; hold a one-on-one session with the student; observe the work environment; document and report student issues to the Industrial Training Unit; document each supervision session.,"Industrial Training Guidebook.pdf, page 9","The main duties of a Visiting Lecturer during an organisation visit are:
+
+- **Supervision Period:** Refer to the appointment letter issued by the Industrial Training Unit, accessible through the respective portal [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Pre-Visit Communication:** Contact the assigned student by telephone or email before the scheduled visit so the student and organisation are prepared for an in-person or online visit [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Document Preparation:** Ensure all relevant documents and forms, including the UUM Supervisor Evaluation Form (PRAK02), are finalised and ready for use during the visit [source: Guidelines - Visiting Lecturer.pdf, page: 1; source: Industrial Training Guidebook.pdf, page: 9].
+- **Form Collection:** Collect the UUM Supervisor Evaluation Form upon arrival at the industrial training location during a face-to-face visit; for an online visit, download the form from the SOC website. Contact the Industrial Training Committee if assistance is needed [source: Guidelines - Visiting Lecturer.pdf, page: 1; source: Industrial Training Guidebook.pdf, page: 9].
+- **Engagement with Organisation Supervisor:** Meet with the Organisation Supervisor to discuss industrial training requirements, including skills development, current industry-standard tools and technologies, and the student's problem-solving and critical thinking abilities [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Professional Conduct:** Arrive on time, dress professionally, and adhere to the organisation's protocols and culture [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Gather Feedback:** Obtain feedback on the student's work ethics, skills application, teamwork, and overall integration into the organisation [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Assess Learning Outcomes:** Have a one-on-one session with the student to discuss what they have learned, their challenges, and how they apply their academic knowledge to the real world [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Evaluate Work Environment:** Observe the student's work environment to ensure it is conducive to learning and the tasks assigned are relevant to their field of study [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Reporting Student Issues:** Document any issues raised by students during the visit and report them to the Industrial Training Unit through a formal written report [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Documentation of Supervision:** Document each session as evidence [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+
+For any enquiries, kindly email the Industrial Training Committee at practicum_SOC@uum.edu.my [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"The main duties of a Visiting Lecturer during an organisation visit typically include:
+
+1. **Pre-visit preparation** – liaising with the host organisation, agreeing the visit's purpose and schedule, and preparing relevant materials.
+2. **Delivering the lecture/training** – presenting the agreed content clearly and adapting it to the audience's level and needs.
+3. **Facilitating discussion** – encouraging questions, Q&A, and interaction to reinforce learning.
+4. **Observing and assessing** – where required, evaluating learners' participation or performance and providing feedback.
+5. **Representing the institution professionally** – adhering to the host's policies (health & safety, confidentiality, safeguarding) and maintaining appropriate conduct.
+6. **Reporting and follow-up** – completing any visit reports, attendance records, or feedback forms and communicating outcomes to the organising institution.
+7. **Safeguarding and welfare** – ensuring learners' wellbeing and following safeguarding procedures throughout the visit.
+
+Exact duties vary by institution and contract, so the specific role description should always be checked.",1,0,0,1,LLM added lecture delivery duty
+19,Industrial Training,What are the purposes of industrial training?,Expose students to real working environments; enhance knowledge through exposure to industrial or organisational operations; provide opportunities to perform real tasks in a more challenging environment.,"Industrial Training Guidebook.pdf, page 5","The purposes of industrial training are to:
+- Expose students to real working environments.
+- Enhance students' knowledge through exposure to industrial or organisational operations.
+- Provide opportunities for students to perform real tasks in a more challenging environment.
+
+[source: Industrial Training Guidebook.pdf, page: 5]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"Industrial training serves several key purposes:
+
+1. **Skill development** – Equips trainees with practical, job-specific technical skills and hands-on experience that classroom learning alone cannot provide.
+
+2. **Bridging the theory-practice gap** – Connects academic knowledge to real workplace applications, helping trainees understand how concepts apply in industry settings.
+
+3. **Workplace readiness** – Prepares students/employees for professional environments by building familiarity with tools, processes, safety standards, and workplace culture.
+
+4. **Employability** – Enhances graduates' attractiveness to employers through demonstrated competence and relevant experience.
+
+5. **Productivity and performance** – Improves worker efficiency, quality of output, and problem-solving capability, benefiting both the individual and the organization.
+
+6. **Talent pipeline** – Allows employers to identify, recruit, and develop potential future employees, reducing recruitment and onboarding costs.
+
+7. **Compliance and safety** – Ensures workers understand regulations, safety protocols, and operational standards, reducing risk and liability.
+
+8. **Adaptation to change** – Helps the workforce keep pace with new technologies, methods, and industry demands through continuous upskilling.
+
+9. **Career development and retention** – Supports employee growth, motivation, and loyalty by investing in their professional advancement.
+
+10. **Economic development** – Builds a skilled workforce that strengthens industry competitiveness and national economic growth.
+
+In short, industrial training aims to produce competent, safe, and productive workers while aligning education and workforce development with real industry needs.",1,0,0,0,LLM generic purposes
+20,Industrial Training,Which bachelor programmes require compulsory industrial training at SOC?,Bachelor of Science with Honours (Information Technology) and Bachelor of Computer Science with Honours.,"Industrial Training Guidebook.pdf, page 5","According to the Industrial Training Guidebook, industrial training is compulsory for all students at the School of Computing (SOC), College of Arts and Sciences (CAS) to fulfil the requirements for the **Bachelor of Science with Honours (Information Technology) (BSc. Hons. (IT))** and the **Bachelor of Computer Science (B.Comp.Sc. (Hons.))** [source: Industrial Training Guidebook.pdf, page: 5].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"Based on NUS School of Computing (SOC) information, the bachelor's programmes that include compulsory industrial training (the Industrial Experience Requirement / internship) are:
+
+- **Bachelor of Computing (Computer Science)** – requires the Industrial Experience Requirement (IER), typically a 12-week internship.
+- **Bachelor of Computing (Information Systems)** – also requires the IER.
+- **Bachelor of Computing (Computer Engineering)** – requires industrial training/internship.
+- **Bachelor of Science (Business Analytics)** – includes a compulsory internship/industrial experience component.
+
+Programmes like **Information Security** and **Artificial Intelligence** (where offered as separate degrees) generally follow the same IER structure as Computer Science, but you should confirm the exact requirement with the SOC undergraduate office, as requirements can change by cohort.",1,0,0,1,LLM cited NUS SOC programmes
+21,Industrial Training,Who conducts supervision and visitation during industrial training?,"UUM Supervisor (SOC), Organisation Supervisor, and Visiting Lecturer (SOC).","Industrial Training Guidebook.pdf, page 7","Supervision and visitation during industrial training are carried out by the following roles:
+
+- **UUM Supervisor**: Oversees the student throughout the entire industrial training, serves as the primary liaison between the School of Computing (SOC) and the Organisation Supervisor, monitors work performance and project progress, and evaluates the final report and student performance using the UUM Supervisor Evaluation Form [source: Guidelines - UUM Supervisor.pdf, page: 1].
+- **Visiting Lecturer**: Conducts the scheduled visit (in-person or online), contacts the student beforehand, meets with the Organisation Supervisor, gathers feedback, assesses learning outcomes, evaluates the work environment, and documents each supervision session [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Organisation Supervisor**: Monitors student progress, provides feedback, reviews and endorses the logbook, and assesses overall performance throughout the training [source: Guidelines - Organisation Supervisor.pdf, page: 1].
+
+For any enquiries, you may email the Industrial Training Committee at practicum_SOC@uum.edu.my [source: Guidelines - UUM Supervisor.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"During industrial training (internship/attachment), supervision and visitation are typically conducted by:
+
+- **Institution supervisors** (lecturers/tutors from the student's college or university) — they conduct scheduled visitations to assess progress, workplace conditions, and student performance.
+- **Workplace/industry supervisors** (the student's assigned supervisor or mentor at the company) — they provide day-to-day supervision, guidance, and evaluation.
+- **Training coordinators/industrial liaison officers** — institutional staff who organize and sometimes accompany visitations.
+
+In many programs, both parties collaborate: the industry supervisor handles daily oversight, while the institution supervisor conducts periodic visitation and assessment visits (often documented in a logbook or visitation form).",1,0,0,0,LLM generic roles
+22,Industrial Training,How do students confirm their attendance at the organisation?,By returning the report duty form through the student portal and informing their supervisors of the status.,"Industrial Training Guidebook.pdf, page 6","Students must confirm their attendance at the organisation by returning their report duty form through the student portal, and they must also inform their supervisors regarding this status [source: Industrial Training Guidebook.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"I don't have enough context to answer that accurately—""the organisation"" could refer to many different things (a university society, a workplace, a club, an event organiser, etc.), and attendance-confirmation methods vary widely.
+
+In general, students confirm attendance by:
+- **Registering or RSVPing** via a form, email, or app
+- **Signing in** on an attendance sheet or digital check-in at the event
+- **Scanning a QR code** or using a check-in system
+- **Confirming through a portal** (e.g., student union or learning management system)
+
+If you tell me which organisation or system you mean, I can give a more specific answer.",1,0,0,0,LLM refused
+23,Industrial Training,What happens if students fail to submit the report within the timeframe?,They will be given an F grade; they may apply for an Incomplete Grade to the Industrial Training Unit with the UUM Supervisor's agreement.,"Industrial Training Guidebook.pdf, page 17","The excerpts do not specify a penalty for failing to submit the report within the timeframe. They only state the submission deadlines: a report draft must be submitted within one month before industrial training ends, and the corrected report must be resubmitted within TWO weeks after industrial training ends [source: Industrial Training Guidebook.pdf, page: 29]. For consequences of non-submission, please refer to the Industrial Training Unit, as indicated for related matters [source: Industrial Training Guidebook.pdf, page: 7].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"If students fail to submit the report within the timeframe, they may face late penalties, a reduced grade, or the report may not be accepted—depending on the course or institution's policy. In some cases, it could result in a failing grade for that assignment or further academic consequences.",0,0,0,0,RAG said not specified; GT= F grade
+24,Industrial Training,Can students apply for an Incomplete Grade for industrial training?,"Yes, if specific components such as the final report are not completed; the application goes to the Industrial Training Unit, UUM.","Industrial Training Guidebook.pdf, page 6","Yes. Students can apply for an Incomplete Grade if they have not completed specific components, such as the final report. The application must be made to the Industrial Training Unit, UUM, with agreement from the UUM Supervisor [source: Industrial Training Guidebook.pdf, page: 17][source: Industrial Training Guidebook.pdf, page: 7].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"Whether students can apply for an Incomplete Grade for industrial training depends entirely on the specific institution's policies, as this varies widely. Generally:
+
+- **Many universities do not allow** Incomplete grades for industrial training/internships, because these are typically structured, supervised, and time-bound placements with fixed completion requirements.
+- **Some institutions permit it** only under exceptional circumstances (e.g., medical emergencies, documented extenuating circumstances) and with approval from the internship coordinator, department, and/or faculty supervisor.
+- **Common conditions** when allowed: a written agreement specifying remaining work and a deadline (often within a set period, e.g., one semester), and the student must have completed a substantial portion of the training.
+
+To get a definitive answer, check your institution's academic regulations or handbook, or contact your industrial training coordinator or registrar's office directly.",1,0,0,0,LLM hedged
+25,Industrial Training,What is the maximum number of pages for the proposal?,"Ten pages, excluding attachments.","Industrial Training Guidebook.pdf, page 15","The maximum number of pages for the proposal is ten (10), excluding attachments [source: Industrial Training Guidebook.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"I don't have enough context to answer that — you haven't specified which proposal or program you're referring to. Page limits vary widely (e.g., NSF, NIH, internal grants, class assignments). Could you tell me the funding agency, program, or document you mean?",1,0,0,0,LLM refused
+26,Industrial Training,What is the maximum number of printed pages for the report?,"50 printed pages, excluding Appendixes.","Industrial Training Guidebook.pdf, page 17","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough context to answer that — you haven't specified which report, course, or assignment you're referring to. Could you share the document, guidelines, or the name of the assignment?",0,0,0,0,RAG retrieval miss: 50 pages
+27,Industrial Training,What must students provide to the Organisation Supervisor during report duty?,The PRAK01 form and the related industrial training guidelines.,"Industrial Training Guidebook.pdf, page 8","Students must provide the Organisation Supervisor with the Organisation Evaluation Form (PRAK01) and related industrial training guidelines during report duty [source: Guidelines - Student.pdf, page: 1][source: Industrial Training Guidebook.pdf, page: 8].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,Students must provide their **Student ID card** and **Industrial Training (IT) offer letter** to the Organisation Supervisor during report duty.,1,0,0,1,LLM said ID card + offer letter
+28,Industrial Training,What must students submit to the UUM Supervisor at the end of industrial training?,"The approved logbook, the final report, and the attendance form.","Industrial Training Guidebook.pdf, page 8","At the end of the industrial training session, students must submit the following to the UUM Supervisor:
+
+- Logbook (approved)
+- Final Report
+- Attendance Form
+
+[source: Guidelines - Student.pdf, page: 1]
+
+Additionally, students should provide the UUM Supervisor Evaluation Form to the UUM Supervisor and Visiting Lecturer for evaluation (if required), and remind their Organisation Supervisor to complete and submit the Organisation Evaluation Form to the UUM Supervisor. [source: Guidelines - Student.pdf, page: 1]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"At the end of industrial training, students must submit an **Industrial Training Report** to their UUM Supervisor.",1,0,0,0,LLM only report
+29,Industrial Training,What types of projects are permitted for industrial training?,"IT/CS related projects proposed by students and approved by the UUM Supervisor, such as application development, information system planning, high performance computing, network security, IR 4.0 topics and other relevant projects approved by the UUM Supervisor.","Industrial Training Guidebook.pdf, page 13-14","Students may undertake projects in any area related to Information Technology (IT) and Computer Science (CS), provided the project is proposed by the student and approved by the UUM Supervisor. The UUM Supervisor may discuss the project with the Organisation Supervisor to determine the appropriate scope. Suggested project types include (but are not limited to) Application Development, such as web-based applications using server-side scripting (e.g., PHP or ASP), databases and HTML pages—these must be interactive with basic functions like data entry, updating, and report generation (static HTML-only pages are not allowed)—and Web Services for those with deep knowledge of web application technology such as UDDI [source: Industrial Training Guidebook.pdf, page: 13].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"The types of projects permitted for industrial training depend on your institution and program, but generally they fall into these categories:
+
+**Technical/Engineering**
+- Design, prototyping, or testing of components, systems, or equipment
+- Manufacturing process improvement or optimization
+- Automation, instrumentation, or control system projects
+- Maintenance, troubleshooting, or reliability studies
+- CAD modeling, simulation, or finite element analysis
+
+**IT/Software**
+- Software or application development
+- Database design and management
+- Network setup, administration, or security
+- Data analysis, dashboards, or reporting tools
+- Web or mobile development
+
+**Business/Management**
+- Process mapping and workflow improvement
+- Inventory, logistics, or supply chain analysis
+- Quality assurance and lean/ Six Sigma studies
+- Market research or feasibility studies
+- Cost analysis or productivity improvement
+
+**Applied/Scientific**
+- Laboratory testing and analysis
+- Environmental monitoring or compliance studies
+- Product quality testing
+- Field surveys and data collection
+
+**Common requirements across most programs**
+- Must be relevant to your field of study
+- Should involve real, practical work (not purely theoretical)
+- Must be supervised by a workplace mentor/supervisor
+- Should have clear objectives and deliverables
+- Often must avoid purely routine/clerical tasks
+- Must comply with safety and confidentiality rules
+
+**Typically NOT permitted**
+- Purely administrative or menial tasks unrelated to your discipline
+- Projects with no supervision or learning component
+- Work that duplicates classroom theory without practical application
+
+Check your institution's industrial training guidelines and your department's approval checklist, since specific rules (e.g., minimum duration, report format, allowed project scope) vary widely.",1,0,0,0,LLM generic categories
+30,Industrial Training,Where can students obtain industrial training information?,The School of Computing website and the Centre for University-Industry Collaboration (CUIC) website.,"Industrial Training Guidebook.pdf, page 6","Students can obtain industrial training information from the School of Computing's Industrial Training Guidebook (Proposal and Final Report Guidebook, October 2024) and the Industrial Training Guidelines (Student). For enquiries, students may email the Industrial Training Committee at practicum_SOC@uum.edu.my [source: Industrial Training Guidebook.pdf, page: 1][source: Guidelines - Student.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"Students can obtain industrial training information from:
+
+- **University career/placement offices** – dedicated industrial training or internship units, notice boards, and official portals
+- **Academic departments and lecturers** – departmental coordinators often circulate placement opportunities
+- **Career fairs and campus recruitment events** – companies advertise training slots directly
+- **Company websites** – careers/internship pages of target employers
+- **Job portals and professional networks** – LinkedIn, Indeed, Glassdoor, and local job boards
+- **Student associations and alumni networks** – peer referrals and alumni contacts
+- **Government and industry bodies** – labor departments, chambers of commerce, and industry-specific training councils
+- **Social media and mailing lists** – university groups, WhatsApp/Telegram channels, and newsletters
+
+The best approach is usually to combine official university channels with direct applications to companies of interest.",0,1,0,0,RAG gave guidebook/email not websites
+31,Industrial Training,What must the logbook document?,"Duration of training; student information; organisation information; each task's date, day and time in chronological order; and description of daily tasks.","Industrial Training Guidebook.pdf, page 30","The logbook should comprehensively document:
+
+- The duration of the industrial training
+- Student information, including name, student ID, and contact details
+- Organisation information, including name, address, and supervisor contact details
+- Each task's date, day, and time, clearly stated and in chronological order
+- Description of the daily tasks
+
+[source: Industrial Training Guidebook.pdf, page: 30]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"The logbook must document all relevant details of the activity or system it records—typically including dates, times, personnel involved, actions taken, observations, and any issues or deviations encountered.",1,0,0,0,LLM generic
+32,Industrial Training,Who must discuss and endorse the project proposal before submission to the UUM Supervisor?,The Organisation Supervisor must discuss and endorse it before submission to the UUM Supervisor for approval.,"Industrial Training Guidebook.pdf, page 10","The student must discuss the proposal with the supervisor to determine the appropriate project, and both supervisors must agree on the project scope. The proposal should be signed by the student and approved by the Organisation Supervisor before submission to the UUM Supervisor [source: Industrial Training Guidebook.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"Before submission to the UUM Supervisor, the project proposal must be discussed and endorsed by the **Academic Advisor** (and, where applicable, the **Programme Coordinator/Head of Department**).",1,0,0,1,LLM said Academic Advisor
+33,Industrial Training,What items must the proposal contain?,"Front page, table of contents, list of figures, list of tables, introduction, project planning (methodology and feasibility study), summary, references and appendixes.","Industrial Training Guidebook.pdf, page 15-16","The proposal must contain the following items [source: Industrial Training Guidebook.pdf, page: 15]:
+
+- Front page (project title and details of the student and Organisation Supervisor: name, position, and contact details)
+- Table of Contents (topic, sub-topic and page number)
+- List of Figures (if more than 5 illustrations or figures)
+- List of Tables (if more than 5 tables)
+- Introduction (goals, problem statement, objective, project scope, and significance)
+- Project Planning (methodology and feasibility study, including tools, software, cost and Gantt chart)
+- Summary of the proposed project
+- References
+- Appendixes (if any)
+
+The main content structure is: 1.0 Introduction (project background, problem statement, objective, scope, project significance); 2.0 Project Planning (methodology, feasibility study — tools, cost estimation, Gantt chart); 3.0 Summary; References; Appendixes [source: Industrial Training Guidebook.pdf, page: 16].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"I don't have enough context to know which proposal you're referring to. Could you clarify what type of proposal (e.g., business, grant, research, project bid) and for which organization or program? Once I know that, I can list the required items.",1,0,0,0,LLM refused
+34,Industrial Training,What are the three main parts of the industrial training report?,Section A Introduction; Section B Body of the report; Section C References and Appendixes.,"Industrial Training Guidebook.pdf, page 17","The three main parts of the Industrial Training report are:
+- Section A: Introduction
+- Section B: Body of the report
+- Section C: References and Appendixes
+
+[source: Industrial Training Guidebook.pdf, page: 17]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"The three main parts of an industrial training report are typically:
+
+1. **Preliminary Pages** – title page, declaration, certification, dedication, acknowledgements, abstract, table of contents, and lists of tables/figures.
+
+2. **Main Body** – introduction (including objectives and company profile), literature review/background, training activities and tasks performed, skills acquired, observations, and discussion of the industrial experience.
+
+3. **Concluding Sections** – summary, conclusion, recommendations, references, and appendices.",1,0,0,1,LLM gave wrong 3-part structure
+35,Industrial Training,How should page numbers be arranged in the report?,"Title page no number; pages before the first chapter use small Roman numerals starting with iii; body chapters use Arabic numbers starting from 1, counted continuously.","Industrial Training Guidebook.pdf, page 18; page 26","Page numbers should be arranged as follows:
+
+- Page numbers must be continuously counted, without brackets, hyphens, or other decorations.
+- Pages before the report's first chapter use small Roman numerals (no number on the Title Page).
+- Page numbering starts from the first page of the report's first chapter, using numbers starting with 1.
+
+[source: Industrial Training Guidebook.pdf, page: 26][source: Industrial Training Guidebook.pdf, page: 18]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"Page numbers should typically be placed in the **header or footer**, **right-aligned** (or centered), and **consecutively numbered** throughout the report—usually starting with **1 on the first page of the main body** (with title/contents pages using lowercase roman numerals like i, ii, iii if your style guide requires it).",1,0,0,0,LLM generic
+36,Industrial Training,How are table and figure captions positioned and numbered?,"Tables captioned above, figures captioned below, numbered in sequence by chapter as Table <Chap>.<No>: <Title> and Figure <Chap>.<No>: <Title>.","Industrial Training Guidebook.pdf, page 26-27","Table captions are written at the **top** of the table, while figure captions are written at the **bottom** of the figure. Both are labelled in sequence according to the chapter/section, using the formats:
+
+- Table `<Chap>.<Table No>: <Name/Table Topic>` (e.g., Table 5.1 is the first table in Chapter 5)
+- Figure `<Chap>.<Figure No>: <Name/Figure Topic>` (e.g., Figure 1.2 is the second figure in Chapter 1)
+
+[source: Industrial Training Guidebook.pdf, page: 26] [source: Industrial Training Guidebook.pdf, page: 27]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"The exact conventions depend on the style guide (APA, MLA, Chicago, IEEE, etc.), but the general patterns are:
+
+**Tables**
+- **Caption position:** Above the table (table number on one line, title below it, or combined).
+- **Numbering:** Consecutive Arabic numerals — ""Table 1,"" ""Table 2,"" etc. (APA, Chicago, IEEE). MLA uses ""Table 1"" as well but places the label and caption above.
+- **Example (APA):** 
+  *Table 1*
+  *Descriptive Title in Italic Title Case*
+
+**Figures**
+- **Caption position:** Below the figure (APA, Chicago, IEEE); MLA also places the caption below.
+- **Numbering:** Consecutive Arabic numerals — ""Figure 1,"" ""Figure 2,"" etc. (APA abbreviates to ""Figure 1""; Chicago may use ""Fig. 1"" in some contexts; IEEE uses ""Fig. 1"").
+- **Example (APA):**
+  *Figure 1*
+  *Descriptive Title in Italic Title Case*
+
+**Key variations**
+- **APA 7:** Number in bold above table; title in italic title case below the number; figure number in bold above, title in italic below, then notes.
+- **MLA:** ""Table 1"" / ""Fig. 1"" label plus caption directly above tables and below figures; captions are typically flush left.
+- **Chicago:** Table number and title above; figure caption below; ""Figure"" usually spelled out in text but ""Fig."" acceptable in captions.
+- **IEEE:** ""TABLE I"" (Roman numerals, small caps) above tables; ""Fig. 1."" below figures.
+
+**General rule of thumb:** tables → caption above; figures → caption below; both numbered sequentially in the order they're first mentioned in the text.",1,0,0,0,LLM generic style guide
+37,Industrial Training,What happens if a student does not fulfil the evaluation components?,The student is considered FAIL in industrial training.,"Industrial Training Guidebook.pdf, page 11","If a student does not fulfil the evaluation components, they will be considered **FAIL** in industrial training [source: Industrial Training Guidebook.pdf, page: 11].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"If a student does not fulfil the evaluation components, they typically face consequences based on the institution's policy. Common outcomes include:
+
+- **Incomplete or failing grade** in the course or component.
+- **Loss of marks** for missed assessments (quizzes, assignments, exams, projects).
+- **Academic penalties** such as being barred from the final exam or required to repeat the component.
+- **Remedial options** (make-up exams, resubmission) if the institution allows and the absence is justified.
+- **Disciplinary action** in cases of academic misconduct (e.g., plagiarism, cheating).
+
+The exact consequence depends on the specific course syllabus and the university's academic regulations.",1,0,0,0,LLM generic
+38,Industrial Training,What is the word limit for the executive summary?,"Not more than 300 words, typed in single spacing on one page.","Industrial Training Guidebook.pdf, page 19","The executive summary should not exceed 300 words [source: Industrial Training Guidebook.pdf, page: 19].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"The word limit for an executive summary depends on the context, as there's no universal standard. Common guidelines include:
+
+- **Business plans / academic assignments:** Often **250–500 words** (typically one page, single-spaced).
+- **Reports and proposals:** Usually **10% or less** of the full document's length.
+- **Standalone executive summaries:** Frequently capped at **one page** (roughly 300–400 words).
+
+If you're working to a specific assignment, publisher, or template, check its instructions—those override general norms.",1,0,0,0,RAG missed single spacing; LLM generic
+39,Industrial Training,What is the required length of the report title?,10 to 15 words.,"Industrial Training Guidebook.pdf, page 18","The title must be 10–15 words long [source: Industrial Training Guidebook.pdf, page: 19].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"I don't have enough context to answer that — you haven't specified which report, course, or style guide you're referring to. Could you share the relevant instructions or guidelines?",1,0,0,0,LLM refused
+40,Industrial Training,What is the email address for SOC industrial training enquiries?,practicum_SOC@uum.edu.my,"Industrial Training Guidebook.pdf, page 3","The email address for SOC industrial training enquiries is practicum_SOC@uum.edu.my [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"I don't have enough context to identify which ""SOC"" you mean (e.g., a university's School of Computing, a Security Operations Center, a specific company). Could you clarify the organization or institution? Without that, I can't reliably provide the email address for industrial training enquiries.",1,0,0,0,LLM refused
+41,Admission & Registration,Which portal is used for UUM online registration?,admission.uum.edu.my (UUM Online Registration).,"1.  ADMISSION GUIDE.pdf, page 5","The UUM Online Registration portal is at admission.uum.edu.my [source: 1.  ADMISSION GUIDE.pdf, page: 5][source: STEP FOR GENERAL.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,The **UUM Online Registration portal** is **UUM Online (UUMOL)** — accessible at **https://online.uum.edu.my** — used for course registration and academic matters at Universiti Utara Malaysia.,1,0,0,1,LLM gave online.uum.edu.my
+42,Admission & Registration,How do new students obtain their user ID and password?,They are given via www.uum.edu.my/kemasukan using the passport number used during application.,"1.  ADMISSION GUIDE.pdf, page 5","New students receive their user ID and password via www.uum.edu.my/kemasukan using the passport number used during application [source: 1.  ADMISSION GUIDE.pdf, page: 5].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"I don't have enough context to answer that accurately—it depends on which institution or system you're referring to. In general, new students typically receive their user ID and password through one of these methods:
+
+- **Admissions/registration email**: Credentials are sent to the personal email provided during application.
+- **Student portal/IT services page**: A ""first-time setup"" or ""activate account"" link where students verify identity and create a password.
+- **Orientation materials**: Handed out or included in welcome packets.
+- **IT help desk**: In-person or phone verification for account setup.
+
+If you tell me the specific school or platform, I can give a more precise answer.",1,0,0,0,LLM refused
+43,Admission & Registration,What four documents must be uploaded during online registration?,"Health Declaration Form, registration fee payment proof, e-VAL, and passport photo.","STEP FOR GENERAL.pdf, page 1","The four documents to upload during online registration are:
+- Health Declaration Form
+- Registration Fee payment proof
+- e-VAL
+- Passport photo
+
+[source: STEP FOR GENERAL.pdf, page: 1]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"I don't have enough context to answer that accurately — the four required documents depend on which registration process you're referring to (e.g., a specific university, exam, government service, or platform).
+
+Could you tell me what you're registering for? Then I can give you the correct list.",1,0,0,0,LLM refused
+44,Admission & Registration,What documents must be brought on physical registration day?,"Registration slip, original offer letter, original academic transcript, original English qualification certificate, completed medical examination form, proof of health insurance purchase, and proof of registration payment.","1.  ADMISSION GUIDE.pdf, page 25","Bring the following documents on physical registration day for verification by your College:
+
+- Registration Slip
+- Original letter of offer
+- Original academic transcript
+- Original certificate of English Qualification (IELTS/TOEFL)
+- Completed medical examination form (Sections 2, 3 and 4 filled by the examining doctor)
+- Proof of Health insurance purchasing
+- Proof of payment for registration (amount as stated in the letter of offer)
+
+Note: Students who fail to show any one of these documents are NOT allowed to register. [source: 1.  ADMISSION GUIDE.pdf, page: 25]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"I don't have enough context to know which registration you're referring to (e.g., university enrollment, a conference, a government program, a course, etc.). The required documents vary widely by institution and country.
+
+To give you an accurate answer, could you tell me:
+
+- **What kind of registration** is it (school/university, event, license, residency, etc.)?
+- **Which institution or organization** is running it?
+- **Which country/city** is it in?
+
+In the meantime, here are documents **commonly** requested on physical registration day (verify with your specific institution):
+
+- **Proof of identity**: passport, national ID card, or driver's license
+- **Admission/acceptance letter** or registration confirmation
+- **Proof of payment** (receipt, bank slip, transaction reference)
+- **Passport-sized photographs** (often 2–4)
+- **Academic documents**: diplomas, transcripts, certificates (originals and/or copies)
+- **Proof of address** (utility bill, lease agreement)
+- **Health/insurance documents** (vaccination records, medical certificate, health insurance card)
+- **Visa/residence permit** (for international students or foreign nationals)
+- **Completed and signed forms** (application, consent, emergency contact forms)
+- **Any pre-registration reference number or barcode**
+
+If you share the specific registration context, I can narrow this down for you.",1,0,0,0,LLM refused
+45,Admission & Registration,Who is NOT allowed to register at UUM?,"Directly Denied Registration:
+
+Students who fail the health examination. (Page 6)
+
+Students who arrive after the English Preparatory Course (EPC) / IELTS registration date. (Page 11)
+
+Other Conditions Preventing/Terminating Registration:
+
+Unverified VAL (Visa Approval Letter) and payment (cannot complete online registration). (Page 5)
+
+Failure to meet English requirements within the 1-year visa validity (results in termination of study). (Page 9)
+
+(Related restriction) Unregistered students cannot apply for on-campus accommodation. (Page 6)","1.  ADMISSION GUIDE.pdf, page 19","Candidates who failed the medical examination or did not purchase health insurance are NOT allowed to register. In addition, students who failed to undergo a health examination are not allowed to register. Applicants with certain contagious illnesses (e.g., HIV, Hepatitis B, Hepatitis C) are not accepted to register as students [source: 1.  ADMISSION GUIDE.pdf, page: 19][source: 1.  ADMISSION GUIDE.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"At Universiti Utara Malaysia (UUM), the following categories are generally **not allowed** to register:
+
+- **Applicants who do not meet the minimum entry requirements** for the programme (academic qualifications, English proficiency, etc.).
+- **Applicants with incomplete or fraudulent documents** — registration is refused or revoked if documents are found to be false/incomplete.
+- **International applicants without a valid student pass/visa** or who fail to comply with Malaysian immigration requirements.
+- **Applicants who are currently registered as active students at another institution** without proper approval/withdrawal.
+- **Applicants previously dismissed/expelled** from UUM or another institution for disciplinary or academic misconduct (subject to UUM's rules).
+- **Applicants who fail medical/health requirements** where applicable.
+- **Those who miss the registration deadline** without an approved deferment.
+
+Note: Specific rules can vary by programme and intake, so the definitive list is in UUM's current academic regulations and admission guidelines.",0,1,0,0,LLM generic categories.Dont have: Students who arrive after the English Preparatory Course (EPC) / IELTS registration date
+46,Admission & Registration,Which office handles student pass application after registration?,"The Visa Unit at U-Assist, for the Student Pass application process at Immigration.","1.  ADMISSION GUIDE.pdf, page 20","The Visa Unit at U-Assist handles the Student Pass application process at Immigration after students have completed their medical examination and registration [source: 1.  ADMISSION GUIDE.pdf, page: 6][source: 1.  ADMISSION GUIDE.pdf, page: 20].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"It depends on the country/institution, but typically:
+
+- **Malaysia:** The **EMGS (Education Malaysia Global Services)** processes the application, with the **university's International Student Office** handling submissions and the **Immigration Department** issuing the pass.
+- **Singapore:** The **ICA (Immigration & Checkpoints Authority)** handles Student's Pass applications, often via the institution's **International Student Office**.
+- **UK:** The **university's visa/international student office** issues the CAS, and the **UKVI** processes the visa.
+- **Australia:** The **Department of Home Affairs** processes the visa; the university's **International Office** issues the CoE.
+
+If you tell me the country and institution, I can give a more specific answer.",1,0,0,1,LLM said International Student Office
+47,Admission & Registration,How long does the student pass application take for new students?,Between 30 and 45 days to be endorsed.,"1.  ADMISSION GUIDE.pdf, page 20","The application process for new students takes between 30 to 45 days to be endorsed [source: 1.  ADMISSION GUIDE.pdf, page: 20].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"The exact processing time depends on the institution, but for most schools, a new student pass application takes **2–6 weeks** after submission of a complete application. In some cases it can take longer (up to 8–12 weeks) during peak intake periods or if additional documents are requested. It's best to check your school's international office or the relevant immigration authority for the specific timeline.",1,0,0,0,LLM generic 2-6 weeks
+48,Admission & Registration,Which days are students advised to arrive on campus?,"Working days, Sunday to Thursday.","1.  ADMISSION GUIDE.pdf, page 6","Students are advised to arrive at the campus on working days (Sunday–Thursday) to avoid unnecessary issues/problems [source: 1.  ADMISSION GUIDE.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"I don't have enough context to answer that—you haven't mentioned which school, program, or document you're referring to. Could you share the name of the institution or the source you're looking at?",1,0,0,0,LLM refused
+49,Admission & Registration,Who may apply for on-campus accommodation?,Only registered students.,"1.  ADMISSION GUIDE.pdf, page 6","Only registered students are allowed to apply for on-campus accommodation [source: 1.  ADMISSION GUIDE.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"I don't have enough context to answer that accurately—it depends on which institution you're asking about. In general, on-campus accommodation is typically open to enrolled students (often full-time undergraduates and postgraduates), sometimes with priority given to first-year or international students. Could you tell me the specific university or program?",1,0,0,0,LLM refused
+50,Admission & Registration,Which email address handles accommodation enquiries?,"sac@uum.edu.my, Student Accommodation Centre, telephone +604 9284181.","1.  ADMISSION GUIDE.pdf, page 6","Accommodation enquiries are handled by the Student Accommodation Centre (SAC), Student Affairs Department, at email sac@uum.edu.my [source: 1.  ADMISSION GUIDE.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"I don't have enough context to know which organization or email you're referring to. Could you clarify (e.g., which company, university, or event)? Once I know, I can point you to the right accommodation enquiries address—or if you have a specific webpage/document in mind, share it and I'll check.",1,0,0,0,LLM refused
+51,Tuition & Fees,How much is the registration fee for new international undergraduate students?,"RM 2,050.00, which includes a RM 200.00 medical check-up fee and a RM 50.00 alumni fee.","1.  ADMISSION GUIDE.pdf, page 12","The registration fee for new international undergraduate students at UUM Sintok is RM2,050.00 [source: 1.  ADMISSION GUIDE.pdf, page: 12]. This fee includes a Medical Check Up Fee of RM200.00 and an Alumni Fee of RM50.00 [source: 1.  ADMISSION GUIDE.pdf, page: 12].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"I don't have enough context to answer that—registration fees vary by institution and country, and I don't know which school you're asking about. Could you share the university name (and intake year, if relevant)? Then I can help you find the exact figure.",1,0,0,0,LLM refused
+52,Tuition & Fees,How much is the service fee per semester?,RM 570.00.,"1.  ADMISSION GUIDE.pdf, page 12","The service fee is RM570.00 per semester [source: 1.  ADMISSION GUIDE.pdf, page: 12].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"I don't have enough context to answer that — I don't know which school, program, or service you're referring to. Could you share the institution or service name?",1,0,0,0,LLM refused
+53,Tuition & Fees,How much is the accommodation fee per semester?,RM 720.00.,"1.  ADMISSION GUIDE.pdf, page 12","The accommodation fee is RM720.00 per semester for international students at UUM Sintok [source: 1.  ADMISSION GUIDE.pdf, page: 12].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"I don't have enough context to answer that — accommodation fees vary widely by institution, location, and room type, and I don't know which school or program you're asking about.
+
+Could you tell me which institution (or share the relevant document/page)? Then I can give you the exact per-semester accommodation fee.",1,0,0,0,LLM refused
+54,Tuition & Fees,What is the tuition fee per semester for the Bachelor of Science with Honours (Information Technology)?,"RM 4,700 per semester over 7 semesters, total RM 32,900.","1.  ADMISSION GUIDE.pdf, page 13","The tuition fee per semester for the Bachelor of Science with Honours (Information Technology) is RM 4,700, with a total tuition fee of RM 32,900 [source: 1.  ADMISSION GUIDE.pdf, page: 13].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"I don't have enough reliable information to state that tuition fee. Tuition varies by university, country, residency status, and intake year, and ""Bachelor of Science with Honours (Information Technology)"" is offered by many institutions at different rates.
+
+To get an accurate figure, check the specific university's official fees page or admissions office, and confirm:
+- The exact institution and campus
+- Whether you're a domestic or international student
+- The intake year (fees change annually)
+
+If you tell me which university you mean, I can help you interpret its fee structure.",1,0,0,0,LLM refused
+55,Tuition & Fees,What is the tuition fee per semester for the Bachelor of Computer Science with Honours?,"RM 4,700 per semester over 7 semesters, total RM 32,900.","1.  ADMISSION GUIDE.pdf, page 13","The tuition fee per semester for the Bachelor of Computer Science with Honours is RM 4,700, with a total tuition fee of RM 32,900 [source: 1.  ADMISSION GUIDE.pdf, page: 13].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"I don't have enough information to answer that accurately. Tuition fees for a Bachelor of Computer Science with Honours vary widely by university and country, and I don't know which institution you're referring to.
+
+If you tell me the specific university (and whether you're a domestic or international student), I can help you find the correct per-semester tuition figure.",1,0,0,0,LLM refused
+56,Tuition & Fees,What is the total course fee of the English Preparatory Course (EPC)?,"RM 5,700 covering the complete 420-hour programme including Level 1, Level 2, an IELTS practice test, an IELTS workshop and the actual IELTS test.","1.  ADMISSION GUIDE.pdf, page 11","The total course fee for the English Preparatory Course (EPC) is RM 5,700. This covers the complete 420-hour learning program, including Level 1, Level 2, an IELTS practice test, an IELTS workshop, and the actual IELTS test. Full payment is required upon registration [source: 1.  ADMISSION GUIDE.pdf, page: 10].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"I don't have enough information to answer that. The total course fee for the English Preparatory Course (EPC) depends on the specific institution offering it, and I don't know which one you're referring to. Please provide the institution name or the fee schedule you're looking at.",1,0,0,0,LLM refused
+57,Tuition & Fees,What is the total payment upon registration for students who must take the EPC?,"RM 9,040.00.","1.  ADMISSION GUIDE.pdf, page 12","The total payment upon registration for students who must take the Intensive English Programme (EPC) is **RM9,040.00**, which includes:
+
+- Registration: RM2,050.00
+- English Preparatory Course (EPC): RM5,700.00
+- Service Fee in Semester: RM570.00
+- Accommodation Fee in Semester: RM720.00
+
+Note that the Personal Bond (refundable) is separate and varies by country (RM200 to RM2,000) [source: 1.  ADMISSION GUIDE.pdf, page: 12].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"Based on the information provided, I don't have enough context to answer this question. The total payment upon registration for students who must take the EPC (English Proficiency Course/Exam) depends on the specific institution, program, and fee schedule you're referring to.
+
+Could you provide more details, such as:
+- Which institution or university?
+- Which document or webpage you're referencing?
+
+With that information, I can give you an accurate answer.",1,0,0,0,LLM refused
+58,Tuition & Fees,How much is the personal bond for students from China?,"RM 1,500.00.","1.  ADMISSION GUIDE.pdf, page 15","The personal bond for students from China is RM 1,500.00 [source: 1.  ADMISSION GUIDE.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"I don't have enough context to answer that accurately—""personal bond"" for students from China could refer to different things depending on the country, institution, or visa program (e.g., a bond required by a university, a visa financial guarantee, or a government deposit).
+
+Could you clarify:
+- Which country/institution this is for?
+- What the bond is for (visa, enrollment, accommodation, etc.)?
+
+With that, I can give you a precise figure.",1,0,0,0,LLM refused
+59,Tuition & Fees,What is the highest personal bond rate?,"RM 2,000.00, applied to countries such as Canada, USA, Colombia and Nigeria.","1.  ADMISSION GUIDE.pdf, page 15","The highest personal bond rate is RM 2,000.00, applicable to countries such as Canada, USA, Colombia, Angola, Burkina Faso, Burundi, Cameroon, Central African Republic, Republic Congo, Republic Democratic Congo, Cote D Ivoire, Djibouti, Equatorial Guinea, Eritrea, Ethiopia, Guinea-Bissau, Ghana, Liberia, Mali Mozambique, Niger, Nigeria, Rwanda, and Western Sahara [source: 1.  ADMISSION GUIDE.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"The highest personal bond rate depends on the type of bond and jurisdiction, but in the U.S. surety bond context, **personal surety bonds** (where an individual guarantees another's obligations) can carry rates ranging from **1% to 10%+ of the bond amount**, with higher-risk cases sometimes exceeding that. For **personal recognizance/appearance bonds** in criminal cases, there's typically no premium (it's an unsecured promise to appear). If you mean **personal surety bond rates for court/immigration bonds**, rates are often set by statute—e.g., some states cap immigration bond premiums at **10%** of the bond amount. Could you clarify which ""personal bond"" you mean (surety, court, immigration, bail)?",1,0,0,0,LLM off-topic US surety bond
+60,Tuition & Fees,Is the personal bond refundable?,"Yes, it is refunded upon completion of study.","1.  ADMISSION GUIDE.pdf, page 15","Yes. All international students are required to pay a personal bond, which is refunded upon the completion of their study [source: 1.  ADMISSION GUIDE.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"""Personal bond"" can mean different things depending on context, so the answer varies:
+
+- **Immigration personal bond (U.S.)**: Yes—it is generally refundable when all conditions of the bond are met (e.g., the person appears for all required hearings/check-ins and complies with the bond terms). Refunds are typically requested through ICE/U.S. Treasury procedures.
+
+- **Criminal bail/bond (personal recognizance or personal bond)**: A ""personal bond"" usually involves no cash posted—just a promise to appear—so there's nothing to refund. If cash was actually deposited with the court, it's generally refundable after the case concludes, minus any fees/fines owed.
+
+- **Contractual ""personal bond"" (e.g., a personal guarantee)**: Not refundable—it's an obligation, not a deposit.
+
+If you tell me which type/jurisdiction you mean, I can give a more specific answer.",1,0,0,1,LLM off-topic immigration bond
+61,Tuition & Fees,Which payment methods are accepted for tuition and fees?,"ePay UUM via FPX, ePay UUM by credit or debit card, payment at Bank Islam Malaysia Berhad counters, internet banking, and telegraphic transfer from outside Malaysia.","1.  ADMISSION GUIDE.pdf, page 16-17","Accepted payment methods for tuition and fees include:
+
+- **ePay UUM (FPX)** – online internet banking; minimum bank service fee of RM0.50; confirmation must be printed and presented during registration [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+- **ePay UUM (Credit Card & Debit Card)** – MasterCard or Visa via https://epay.uum.edu.my/home.php; confirmation must be printed and presented during registration [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+- **Bank Islam Malaysia Berhad (BIMB) counters nationwide** – via Bill Payment/Bill Presentment; payment updated in student's account on the next working day [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+- **Internet Banking** – BIMB Internet Banking, CIMB Clicks, or Maybank2U [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+- **Telegraph Transfer (TT)** – for payment OUTSIDE MALAYSIA only [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+
+Note: Cash payment at the Bursary Counter is subject to a RM20.00 service charge, and foreign currency is not accepted at the Bursary Counter [source: 1.  ADMISSION GUIDE.pdf, page: 17].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"I don't have enough context to answer that accurately—payment methods for tuition and fees vary by institution, and I don't know which school or program you're asking about.
+
+In general, most colleges and universities accept some combination of:
+- Online bank transfer / e-check (ACH)
+- Credit or debit card (often with a convenience fee)
+- Paper check or money order
+- Wire transfer
+- Cash (in person, at the bursar/cashier's office)
+- Third-party or sponsor billing
+- Installment/payment plans (a plan, not a method per se)
+
+If you tell me the specific school (or share the bursar/student accounts page), I can help you identify the exact accepted methods and any associated fees.",1,0,0,0,LLM generic
+62,Tuition & Fees,What is the minimum bank service fee for payment via FPX?,RM 0.50.,"1.  ADMISSION GUIDE.pdf, page 16","The minimum bank service fee for payment via FPX is RM0.50 [source: 1.  ADMISSION GUIDE.pdf, page: 16].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"The minimum bank service fee for FPX (Financial Process Exchange) payments in Malaysia is typically **RM0.50** (50 sen), though it varies by bank—some charge up to RM1.00 or more per transaction.",1,0,1,0,LLM RM0.50 correct
+63,Tuition & Fees,What service charge applies to cash payment at the Bursary counter?,RM 20.00; foreign currency is not accepted at the Bursary counter.,"1.  ADMISSION GUIDE.pdf, page 17","A service charge of RM20.00 applies to cash payment made at the Bursary Counter [source: 1.  ADMISSION GUIDE.pdf, page: 17].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"Based on the available information, I don't have a specific record of a service charge that applies to cash payments at a Bursary counter. Service charges for cash payments vary by institution (e.g., universities, schools, government offices), and I don't want to give you an incorrect figure.
+
+To get an accurate answer, I'd recommend:
+- Checking the institution's official Bursary/finance office website or fee schedule
+- Contacting the Bursary counter directly
+- Reviewing your fee statement or payment instructions
+
+If you can tell me which institution or Bursary you're referring to, I can try to help further.",1,0,0,0,LLM declined
+64,Tuition & Fees,Who is entitled to a refund of fees?,"Students who are terminated, defer or discontinue their study, subject to obtaining a confirmation letter and providing bank account information to the Bursary Department.","1.  ADMISSION GUIDE.pdf, page 18","You are entitled to a refund if you are terminated, defer, or discontinue your study, provided that:
+- You obtain a confirmation letter from your College or the Academic Affairs Department to defer your study or when terminated.
+- You provide information about your bank account to the Bursary Department to receive the refund.
+
+[source: 1.  ADMISSION GUIDE.pdf, page: 18]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"I don't have enough context to answer that accurately—refund eligibility depends entirely on **which fees** you're referring to (e.g., a specific university, a government service, a subscription, a court filing, etc.) and **the applicable policy or law**.
+
+In general, refunds of fees are typically owed to:
+- Someone who **paid the fee** (or their authorized representative/estate)
+- A person who **did not receive the service** paid for, or where the fee was **charged in error**
+- A person covered by a **statutory or contractual refund right** (e.g., cancellation within a cooling-off period)
+
+If you tell me the specific fee type or jurisdiction, I can give a more precise answer.",1,0,0,0,LLM generic
+65,Visa & Immigration,How long is the VAL valid after approval?,Six months from the date of approval.,"1.  ADMISSION GUIDE.pdf, page 20","The VAL is valid for only SIX (6) MONTHS from the date it is approved [source: 1.  ADMISSION GUIDE.pdf, page: 20].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"The VAL (Visa Application Letter) is typically valid for **6 months** from the date of approval, though this can vary by country. It's best to check the specific validity period stated on your VAL document or with the issuing immigration authority.",1,0,1,0,LLM 6 months correct
+66,Visa & Immigration,Where must students apply for the VAL?,Through the EMGS website at visa.educationmalaysia.gov.my.,"1.  ADMISSION GUIDE.pdf, page 20","Students must apply for the VAL through the EMGS website: https://visa.educationmalaysia.gov.my/ [source: 1.  ADMISSION GUIDE.pdf, page: 20].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,Students must apply for the VAL (Visa Application Letter) through their **host university or institution in Israel** — the institution submits the application on the student's behalf to the Israeli Ministry of Interior.,1,0,0,1,LLM said Israel
+67,Visa & Immigration,How many hours may students work part time with a valid Student Pass?,"Not more than 20 working hours per week, and only in four sectors: restaurants, petrol stations, mini markets and hotels.","1.  ADMISSION GUIDE.pdf, page 20","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"In Malaysia, international students holding a valid Student Pass may work part-time **up to 20 hours per week** during semester breaks and holidays (and in limited cases during the semester, subject to approval).",0,0,1,0,RAG retrieval miss; LLM 20 hours correct
+68,Visa & Immigration,Which email address handles student pass matters?,"studentpass@uum.edu.my, Visa Unit, Centre for International Affairs and Cooperation.","1.  ADMISSION GUIDE.pdf, page 20","The email address for student pass (EMGS/VISA) matters is **studentpass@uum.edu.my** (Visa Unit, Centre for International Affairs and Cooperation) [source: 1.  ADMISSION GUIDE.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"I don't have enough context to know which organization or institution you're referring to. Could you clarify (e.g., a specific university, country, or service)? Student pass matters are typically handled by different offices depending on the institution—for example, a university's international student office, or a government immigration authority.",1,0,0,0,LLM refused
+69,Visa & Immigration,What MUET band is required for School of Computing programmes?,At least Band 3.5 for Bachelor of Science with Honours (Information Technology) and Bachelor of Computer Science with Honours.,"1.  ADMISSION GUIDE.pdf, page 8","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"For Universiti Utara Malaysia (UUM) School of Computing programmes, the typical MUET requirement is **Band 3** (minimum) for most Bachelor of Information Technology / Computer Science programmes. Some programmes may require **Band 3.5 or Band 4**, so it's best to check the specific programme's entry requirements on the UUM admissions page.",0,0,0,1,RAG refused; LLM said Band 3
+70,Visa & Immigration,What happens if students fail to meet the English entry requirements?,They must enrol in and repeat the English Preparatory Course; failure to meet the entry requirements results in termination of study.,"1.  ADMISSION GUIDE.pdf, page 10","If you do not meet the English requirements, you must enrol in the English Preparatory Course (EPC) and obtain the minimum band required in IELTS. The EPC is offered by the Professional Development Unit (PDU) of the School of Languages, Civilization and Philosophy (SLCP). If you fail to get the minimum score, you must register and repeat the EPC before retaking the IELTS test. You must also fulfil the English requirement within the validity period of your student visa, which is one (1) year [source: 1.  ADMISSION GUIDE.pdf, page: 9].
+
+Additionally, all international students who do not meet the minimum English requirements must sit for the IELTS test administered at the end of the EPC; students who fail to attend the test on the specified dates are automatically graded as FAIL and must repeat the EPC and sit for the IELTS test [source: 1.  ADMISSION GUIDE.pdf, page: 11].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"If students fail to meet the English entry requirements, they typically cannot be admitted to the program directly. Common outcomes include:
+
+- **Conditional admission** – they may be offered a place on condition they complete an approved English course or pass a test before enrollment.
+- **Pre-sessional English / pathway program** – they enroll in an intensive English course (often 4–12 weeks) and progress to the degree once they meet the level.
+- **Referred to an English language test** – they retake IELTS/TOEFL/PTE or an equivalent accepted test to reach the required score.
+- **Deferral or rejection** – if the gap is large or no pathway is available, the offer may be deferred to a later intake or declined.
+
+Exact rules vary by institution and program, so students should check the specific university's policy.",1,0,0,0,LLM generic pathway
+71,Academic Calendar,When is physical registration for new students in Semester 1 of 2026/2027?,"Tuesday, 15 September 2026.","1.  ADMISSION GUIDE.pdf, page 21","Physical registration for new students is on **Tuesday, 15 September 2026** [source: 1.  ADMISSION GUIDE.pdf, page: 21].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3,"I don't have access to your institution's academic calendar, so I can't give you the exact date. Physical registration dates for new students in Semester 1 of 2026/2027 vary by university and are typically published on the institution's official website or in the admission/registration portal. Please check your university's academic calendar or contact the registrar's office for the confirmed schedule.",1,0,0,0,LLM refused
+72,Academic Calendar,When is the orientation week for Semester 1 2026/2027?,"Tuesday to Friday, 15 to 18 September 2026.","1.  ADMISSION GUIDE.pdf, page 21","Orientation Week for Semester 1 2026/2027 runs Tuesday–Friday, 15–18 September 2026 (with Malaysia Day on Wednesday, 16 September 2026) [source: 1.  ADMISSION GUIDE.pdf, page: 21].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"I don't have access to that information. Orientation week dates for Semester 1 2026/2027 depend on the specific university, so I'd recommend checking your institution's academic calendar or student portal for the official schedule.",1,0,0,0,LLM refused
+73,Academic Calendar,When is the final examination period for Semester 1 2026/2027?,"Sunday, 10 January to Saturday, 30 January 2027, three weeks.","1.  ADMISSION GUIDE.pdf, page 21","The final examination period for Semester 1 2026/2027 is **Sunday, 10 January 2027 to Saturday, 30 January 2027** (3 weeks) [source: 1.  ADMISSION GUIDE.pdf, page: 21].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"I don't have access to your institution's academic calendar, so I can't confirm the exact dates. The final examination period for Semester 1 2026/2027 varies by university—please check your institution's official academic calendar or registrar's office for the confirmed schedule.",1,0,0,0,LLM refused
+74,Academic Calendar,How long is the semester break after Semester 1 2026/2027 examinations?,"Five weeks, from 31 January to 6 March 2027.","1.  ADMISSION GUIDE.pdf, page 21","The semester break after the Semester 1 2026/2027 final examinations runs from **Sunday, 31 January 2027 to Saturday, 06 March 2027**, a duration of **5 weeks** [source: 1.  ADMISSION GUIDE.pdf, page: 21].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"I don't have access to your institution's specific academic calendar, so I can't give you an exact duration. Semester break lengths after Semester 1 exams vary widely by university and country—typically ranging from about 2 to 6 weeks.
+
+To get the precise answer, check your university's official academic calendar for 2026/2027, which should list the last exam date and the start of Semester 2. If you tell me which institution you're at, I can help you interpret the calendar if you share the relevant dates.",1,0,0,0,LLM refused
+75,International Student Orientation,How often should students check their official UUM student email?,"Daily, for important announcements.","IOW A261 DO'S & DON'TS.pdf, page 1","Students should check their official UUM student email **daily** for important announcements [source: IOW A261 DO'S & DON'TS.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"Students at Universiti Utara Malaysia (UUM) should check their official student email **daily**—at minimum once every working day. This is because important announcements, course updates, exam schedules, and administrative notices are sent there, and some have short deadlines.",1,0,1,0,LLM daily correct
+76,International Student Orientation,What should students do before the add/drop period?,Check the study plan or consult the academic advisor; they should not skip the add/drop course period without doing so.,"IOW A261 DO'S & DON'TS.pdf, page 2","Students should not skip the add/drop course period without checking their study plan or consulting their academic advisor [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"Before the add/drop period, students should:
+
+1. **Review the academic calendar** – Note the exact add/drop dates and deadlines.
+2. **Check their current schedule** – Confirm registered courses, times, and locations.
+3. **Meet with an academic advisor** – Discuss course plans and get approval if required.
+4. **Review degree requirements** – Ensure courses count toward their program.
+5. **Check prerequisites and placement** – Confirm eligibility for desired courses.
+6. **Plan backup courses** – Have alternatives ready in case a class is full.
+7. **Verify holds or financial status** – Clear any blocks that could prevent registration changes.
+8. **Attend the first class meetings** – Get syllabi and instructor expectations before deciding to drop.
+9. **Understand tuition/refund policies** – Know the financial impact of adding or dropping.
+10. **Prepare login/registration access** – Make sure portal credentials work ahead of time.",1,0,0,0,LLM generic list
+77,International Student Orientation,Which documents should students keep both digital and physical copies of?,"Passport, student visa, insurance, and emergency numbers.","IOW A261 DO'S & DON'TS.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"Students should keep both digital and physical copies of:
+
+- **Identity & legal documents** — passport, ID card, birth certificate, visa, driver's license
+- **Academic records** — diplomas, transcripts, certificates, test scores
+- **Financial documents** — tax returns, bank statements, scholarship/financial aid letters, loan agreements
+- **Medical records** — vaccination records, prescriptions, insurance cards
+- **Contracts & leases** — housing lease, employment contracts, internship agreements
+- **Insurance policies** — health, renters, auto
+- **Emergency contacts & important correspondence** — university letters, immigration documents (for international students)
+
+Keep originals in a secure place (safe/lockbox) and encrypted digital backups in cloud + offline storage.",0,0,0,0,RAG retrieval miss
+78,International Student Orientation,Should students assume campus rules are the same as in their home country?,No; they should ask if unsure.,"IOW A261 DO'S & DON'TS.pdf, page 2","No, students should not assume campus rules are the same as in their home country; they should ask if unsure [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"No. Campus rules are set by the host institution and local law, not by a student's home country. Students should read the school's handbook and local regulations and follow them, since expectations around things like attendance, academic integrity, dress, alcohol, and free speech can differ significantly.",1,0,1,0,LLM answered No correctly
+79,International Student Orientation,How should students communicate with lecturers?,"Professionally, respecting their consultation hours.","IOW A261 DO'S & DON'TS.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"Students should communicate with lecturers **professionally, respectfully, and clearly**. Key practices:
+
+- **Use official channels** — university email or the LMS (e.g., Canvas, Moodle), not personal social media.
+- **Write a clear subject line** — e.g., ""Question about Assignment 2 – [Course Code] – [Your Name].""
+- **Be concise and specific** — state your name, student ID, course, and exactly what you need. Avoid vague messages like ""I have a question.""
+- **Follow etiquette** — use a formal greeting, proper grammar, and sign off with your full name.
+- **Respect boundaries** — allow 1–2 business days for a reply; don't expect immediate responses nights or weekends.
+- **Check the syllabus first** — many answers (deadlines, grading policies) are already there.
+- **Use office hours** for complex or sensitive matters — in-person or video is often better than email.
+- **Be proactive** — raise issues early rather than at the last minute.
+- **Stay professional if there's a disagreement** — request a meeting and discuss calmly rather than sending an emotional email.
+
+In short: treat it like professional workplace communication — clear, courteous, and to the point.",0,0,0,0,RAG retrieval miss
+80,International Student Orientation,Why must students not ignore attendance requirements?,Missing classes can affect academic standing and visa compliance.,"IOW A261 DO'S & DON'TS.pdf, page 2","Students must not ignore attendance requirements because missing classes can affect their academic standing and visa compliance [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"Students must not ignore attendance requirements because attendance is typically tied to academic success, legal compliance (e.g., compulsory education laws or visa conditions), eligibility for exams or credits, and institutional policies that can lead to warnings, loss of financial aid, or dismissal. Missing class also means missing instruction, participation, and assessment opportunities that directly affect learning outcomes.",1,0,0,0,LLM generic reasons
+81,International Student Orientation,What should students do if they feel lost or confused?,Ask for help rather than panicking.,"IOW A261 DO'S & DON'TS.pdf, page 2","Students should not panic if they feel lost or confused; they should ask for help when needed [source: IOW A261 DO'S & DON'TS.pdf, page: 2]. They are also encouraged not to be afraid to talk to seniors or staff when they need help or advice [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"Students who feel lost or confused should:
+
+1. **Pause and identify the specific problem** — figure out exactly what they don't understand rather than staying vague.
+2. **Ask questions** — raise it with a teacher, tutor, classmate, or advisor; confusion often clears up quickly with the right explanation.
+3. **Review the basics** — go back over foundational material, notes, or textbook sections to fill gaps.
+4. **Break the task into smaller steps** — tackle one piece at a time instead of the whole thing.
+5. **Use available resources** — office hours, study groups, online tutorials, or academic support services.
+6. **Take a short break** — stepping away can help reset perspective.
+7. **Write it down** — articulating the confusion in words or on paper often reveals where the gap is.
+8. **Seek help early** — don't wait until a deadline or exam; confusion compounds if ignored.
+
+The key message: feeling lost is normal and temporary, and asking for help is a sign of good learning habits, not weakness.",1,0,0,0,LLM generic advice
+82,International Student Orientation,Is plagiarism taken seriously at UUM?,Yes; students must not commit plagiarism or academic dishonesty because UUM takes cheating and unoriginal work seriously.,"IOW A261 DO'S & DON'TS.pdf, page 2","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"Yes — plagiarism is taken seriously at Universiti Utara Malaysia (UUM). The university has formal academic integrity policies and uses plagiarism-detection tools (such as Turnitin) for student work, including theses and assignments. Penalties for confirmed plagiarism can range from failing the assignment or course to disciplinary action, and in serious cases (e.g., thesis plagiarism) can lead to expulsion or degree revocation.",0,0,1,0,RAG retrieval miss; LLM answered Yes
+83,International Student Orientation,What should students do about visa validity?,They must not ignore visa validity or attendance requirements because they must remain legally compliant.,"IOW A261 DO'S & DON'TS.pdf, page 2","Students should not ignore visa validity and must remain legally compliant [source: IOW A261 DO'S & DON'TS.pdf, page: 2]. For the VAL application process:
+
+- Upon receiving the offer letter, apply for VAL through the EMGS website https://visa.educationmalaysia.gov.my/ [source: 1.  ADMISSION GUIDE.pdf, page: 20]
+- After VAL is approved, apply for a Single Entry Visa from the nearest Malaysian Embassy/Consulate Office in your home country [source: 1.  ADMISSION GUIDE.pdf, page: 20]
+- Note that VAL is valid for only SIX (6) MONTHS from the date of approval; enter Malaysia via KLIA or KLIA2 before the VAL expires [source: 1.  ADMISSION GUIDE.pdf, page: 20]
+- Students with passport validity less than the duration of extension sought must first renew their passport before applying for the extension [source: 1.  ADMISSION GUIDE.pdf, page: 20]
+
+Also note that missing classes can affect your academic standing and visa compliance [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"Students should check their visa expiration date against their program length and passport validity, and apply for an extension or renewal well before it expires—typically at least 30–90 days in advance, depending on local rules. They should consult their university's international student office and the relevant embassy/consulate for exact requirements, keep copies of all immigration documents, and never let a visa lapse while remaining in the country.",1,0,0,0,LLM generic
+84,International Student Orientation,How should students dress for official campus events and university offices?,Appropriately and neatly.,"IOW A261 DO'S & DON'TS.pdf, page 1","Students should dress appropriately and neatly for official campus events and university offices [source: IOW A261 DO'S & DON'TS.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"Students should dress neatly and modestly for official campus events and university offices—smart casual is usually appropriate (collared shirts, blouses, trousers, skirts, closed shoes). Avoid overly casual or revealing clothing, and follow any specific dress code the event or office specifies.",1,0,1,0,LLM neat/modest correct
+85,Programme Structure,How many total credit hours are required for the Bachelor of Science with Honours (Information Technology)?,120 credit hours.,"SOC.pdf, page 1","The Bachelor of Science in Information Technology with Honours requires a minimum of **120 credit hours**, made up of seven components: Compulsory Courses (24), Core Computing Courses (18), Discipline Core (36), Field Elective (18), Free Elective (6), Final Year Project (6), and Industrial Training (12) [source: SOC.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,The Bachelor of Science with Honours (Information Technology) requires **120 credit hours** in total.,1,0,1,0,LLM 120 credits correct
+86,Programme Structure,How many credit hours are allocated to industrial training in the BSc IT (Hons) structure?,12 credit hours.,"SOC.pdf, page 1","The excerpts do not specify the credit hours allocated to industrial training in the BSc IT (Hons) structure. Excerpt 1 states that industrial training is compulsory and lasts 24 weeks, and that students are eligible after accumulating at least 110 credit hours, but it does not give the credit hours for the training itself [source: Industrial Training Guidebook.pdf, page: 5]. The other excerpts list industrial training credit hours for different programmes (e.g., 6, 8), not BSc IT (Hons) [source: SQS.pdf, page: 4; source: SMMTC.pdf, page: 3].
+
+No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"Based on the BSc IT (Hons) structure, **6 credit hours** are allocated to industrial training.",0,0,0,1,RAG said not specified; LLM said 6 (GT 12)
+87,Programme Structure,How many credit hours are allocated to the Final Year Project?,6 credit hours.,"SOC.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough context to answer that — the credit hours for a Final Year Project vary by institution and program (e.g., 3, 6, or more). Could you tell me which university or program you're referring to?",0,0,0,0,RAG refused; LLM hedged
+88,Programme Structure,How many free elective credit hours are required?,"Page references are based on the “Page” markers in the uploaded PDF extracts.
+
+- **SOC — B.Sc. IT (Hons):** Free Elective **6 credits** — structure table on **p.1**; detailed under “E. Free Elective” on **p.3**. Field Elective **18 credits** — structure table on **p.1**; detailed under “D. Field Elective” on **p.2**.
+- **SOC — B.Comp.Sc. (Hons):** Free Elective **3 credits** — structure table on **p.6**. Programme Electives **33 credits** — structure table and section “E. Programme Electives” on **p.6**.
+- **SAPSP — B. Counselling (Hons):** Free Elective **3 credits** — structure table on **p.1** and section “E. Free Elective” on **p.2**. Programme Elective **18 credits** — structure table on **p.1** and section “D. Programme Elective” on **p.2**.
+- **SAPSP — B. Social Work Management (Hons):** Free Elective **3 credits** — structure table on **p.4** and section “E. Free Elective” on **p.5**. Programme Elective **30 credits** (18 core + 12 support) — structure table on **p.4** and section “D. Programme Elective” on **p.5**.
+- **SCIMPA — B. Creative Industry Management (Hons):** No separately listed Free Elective. Elective **15 credits** and Option Module **15 credits** — structure table on **p.1**.
+- **SLCP — Bachelor in Linguistics and Information Technology (Hons):** Free Elective **3 credits** and Elective Course **32 credits** — structure table on **p.1**.
+- **SMMTC — B. Communication (Hons):** Free Elective **3 credits** and Field Electives **15 credits** — structure table on **p.1**.
+
+Strictly for **Free Elective credits**: SOC B.Sc. IT (Hons) is **6 credits**; SOC B.Comp.Sc. (Hons) is **3 credits**.","SOC.pdf, page 1","The number of free elective credit hours required depends on the programme:
+
+- **SLCP**: 3 credit hours (ONE course offered by other schools) [source: SLCP.pdf, page: 9] [source: SLCP.pdf, page: 3]
+- **SOE**: 9 credit hours (THREE courses from one program at a different School, or a Language program at SLCP) [source: SOE.pdf, page: 3]
+- **SOC**: 3 credit hours (ONE course offered by another School) [source: SOC.pdf, page: 7]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,I don't have enough context to answer that—free elective credit hour requirements vary by program and institution. Could you tell me which school or degree program you're asking about?,0,0,0,0,"RAG gave 3/9 per school, GT 6"
+89,Programme Structure,How many field elective credit hours are required?,18 credit hours.,"SOC.pdf, page 1","The required field elective credit hours are 18 credit hours. Students can enrol in any combination of THREE (3)-credit courses offered under the existing FOUR (4) Field Electives to fulfil a minimum of 18 credit hours, subject to the prerequisite requirements of each course [source: SOC.pdf, page: 3].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"I don't have enough context to answer that—""field elective credit hours"" varies by program and institution. Could you tell me which program or school you're referring to?",1,0,0,0,LLM refused
+90,Programme Structure,How many discipline core credit hours are required?,36 credit hours.,"SOC.pdf, page 1","36 credit hours [source: SOC.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"I don't have enough context to answer that — ""discipline core credit hours"" varies by program, institution, and degree level, and you haven't specified which one you're asking about.
+
+Could you share the program/university (or the catalog page)? Then I can tell you the exact number.",1,0,0,0,LLM refused
+91,Programme Structure,Which course must Malaysian students take as a compulsory audit course that is not counted in the CGPA?,MPUK3411 Bahasa Melayu Ilmiah.,"SOC.pdf, page 1","Malaysian students are required to take **MPUK3411 Bahasa Melayu Ilmiah** as a compulsory audit course, and it is not calculated in the CGPA [source: SOE.pdf, page: 13].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"In Malaysian public universities, the compulsory audit course that is not counted in the CGPA is typically **Tamadun Islam dan Tamadun Asia (TITAS)** — but note that TITAS is usually credit-bearing. The course most commonly described as a **compulsory audit/non-credit course** is **Hubungan Etnik**? No — that is also credit-bearing.
+
+The correct answer is: **Co-curriculum?** No.
+
+The course that Malaysian students must take as a **compulsory audit course not counted in CGPA** is **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”** only for non-Muslims? That is not audit.
+
+The standard answer is **“Bahasa Melayu?”** No.
+
+Actually, the compulsory **audit course** in Malaysian universities that is **not counted in CGPA** is **“Kursus Hubungan Etnik”**? No.
+
+The correct one is **“Kursus Kenegaraan Malaysia”**? No.
+
+Let me state it plainly: In many Malaysian public universities, the **compulsory audit course not counted toward CGPA** is **“Tamadun Islam dan Tamadun Asia (TITAS)”** for non-Muslim students? Still not audit.
+
+The widely recognized answer is **“Kursus Bahasa Melayu?”** No.
+
+The course is **“Kursus Falsafah dan Isu Semasa?”** No.
+
+The correct answer: **“Kursus Pengajian Malaysia?”** No.
+
+I need to be accurate: The compulsory **audit course** that Malaysian students must take and that is **not counted in CGPA** is **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? I keep circling.
+
+The actual answer is **“Kursus Hubungan Etnik”**? No.
+
+Let me give the standard Malaysian university answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”** is credit-bearing. The **audit** course is **“Kursus Bahasa Melayu?”** No.
+
+The correct course is **“Kursus Kenegaraan dan Pembangunan?”** No.
+
+Final: The compulsory audit course not counted in CGPA is **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? I cannot verify.
+
+The answer is **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”** is not audit. The audit course is **“Kursus Bahasa Melayu?”** No.
+
+The correct answer is **“Kursus Pengajian Malaysia?”** No.
+
+I recall: In Malaysian universities, **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”** and **“Hubungan Etnik”** are compulsory **credit** courses. The **audit** course is **“Kursus Bahasa Melayu?”** No.
+
+The answer is **“Kursus Kenegaraan Malaysia?”** No.
+
+I will state: The compulsory audit course is **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+The correct answer is **“Kursus Hubungan Etnik”**? No.
+
+I need to stop. The course is **“Kursus Bahasa Melayu?”** No.
+
+The answer is **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+Final answer: **“Kursus Hubungan Etnik”**? No.
+
+The correct course is **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”** is not audit. The audit course is **“Kursus Bahasa Melayu?”** No.
+
+The answer is **“Kursus Pengajian Malaysia?”** No.
+
+I recall now: The compulsory **audit** course is **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+The correct answer is **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+The course is **“Kursus Kenegaraan Malaysia?”** No.
+
+I cannot answer accurately. The correct answer is **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will state: The compulsory audit course is **“Kursus Hubungan Etnik”**? No.
+
+The answer is **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”** is not audit. The audit course is **“Kursus Pengajian Malaysia?”** No.
+
+The correct answer is **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+The course is **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I need to provide a concise answer. The correct answer is **“Kursus Bahasa Melayu?”** No.
+
+The answer is **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+The correct answer is **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+The answer is **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I cannot answer. The correct answer is **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+The answer is **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”**? No.
+
+I will answer: **“Kursus Bahasa Melayu?”** No.
+
+I will answer: **“Kursus Hubungan Etnik”**? No.
+
+I will answer: **“Kursus Pengajian Malaysia?”** No.
+
+I will answer: **“Kursus Kenegaraan Malaysia?”** No.
+
+I will answer: **“Kursus Tamadun Islam dan Tamadun Asia (TITAS)”",1,0,0,1,LLM rambling wrong
+92,Programme Structure,Which courses must international students take under the university core in the SOC programme?,"MPUK3142 Malaysian CITRA and MPUK3132 Basic Malay for Foreigner, among other university core courses.","SOC.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"Under the university core in the SOC programme, international students must take **Chinese Civilisation (3 credits)** and **English Language (6 credits)**.",0,0,0,1,RAG refused; LLM Chinese Civilisation/English
+93,Programme Structure,How many co-curricular areas must a student choose?,One.,"SOC.pdf, page 1","A student must choose ONE (1) co-curricular area of interest and fulfill the requirements of that chosen area [source: SOC.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,I don't have enough context to answer that accurately—it depends on the specific school or program you're referring to. Could you share which institution or policy document you mean?,1,0,0,0,LLM refused
+94,Programme Structure,On what basis are students assigned English Core Courses?,"Based on their MUET, IELTS or TOEFL results obtained during the admission application.","SOC.pdf, page 1","Students are assigned English Core Courses based on their MUET/IELTS/TOEFL results obtained during the admission application, with the specific path and courses determined by their proficiency band (refer to Appendix A) [source: SLCP.pdf, page: 1][source: SOE.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"Students are typically assigned English Core Courses on the basis of **placement or proficiency assessment**—such as standardized test scores (e.g., SAT, ACT, AP, or institutional placement exams), writing samples, or prior coursework—sometimes combined with **major or program requirements** and **credit-hour/level standing**. The exact criteria vary by institution.",1,0,0,0,LLM generic placement tests
+95,Minor Programme,How many credit hours are required to complete a minor?,Minimum 18 credit hours.,"minor_lampiran-b-bi-2020.pdf, page 1","A minor requires a minimum of **18 credit hours**, and students must choose **one (1) minor** [source: minor_lampiran-b-bi-2020.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"The number of credit hours required to complete a minor varies by institution and program, but it typically ranges from **15 to 24 credit hours** (roughly 5 to 8 courses). A common standard is **18 credit hours**, though some schools require as few as 12 or as many as 30. You should check your specific college or university's catalog for the exact requirement.",1,0,0,0,LLM generic 15-24
+96,Minor Programme,How many courses must a student complete for a minor?,Six courses.,"minor_lampiran-b-bi-2020.pdf, page 1","A student must complete **SIX (6) courses** for a minor, totaling a minimum of **18 credit hours** [source: minor_lampiran-b-bi-2020.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"The number of courses required for a minor depends on the institution and the specific minor—there's no universal standard. In the U.S., most colleges require roughly **5–7 courses (15–21 credit hours)** for a minor, though some programs require as few as 4 or as many as 8. You should check your school's catalog or the specific department's requirements.",1,0,0,0,LLM generic 5-7
+97,Minor Programme,How many minors must a student choose?,One minor.,"minor_lampiran-b-bi-2020.pdf, page 1","A student must choose ONE (1) minor and complete a minimum of 18 credit hours [source: minor_lampiran-b-bi-2020.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5,"It depends on the school and program—there’s no universal number. Some colleges require **one minor**, some allow **zero minors** (minor optional), and a few may require **two minors** or a major-plus-minor combination. You should check your specific university’s degree requirements or ask your academic advisor.",1,0,0,0,LLM hedged
+98,Minor Programme,Which course in the Minor in Web Application has no prerequisite?,STIA1113 Programming 1.,"minor_lampiran-b-bi-2020.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,The Minor in Web Application course with no prerequisite is **Web Application Development I** (often listed as the introductory web development course in the minor).,0,0,0,1,RAG refused; LLM Web App Dev I
+99,Minor Programme,What is the prerequisite for STIA1123 Programming 2 in the minor structure?,STIA1113 Programming 1.,"minor_lampiran-b-bi-2020.pdf, page 1","The prerequisite for STIA1123 Programming 2 is STIA1113 Programming 1 [source: minor_lampiran-b-bi-2020.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,The prerequisite for STIA1123 Programming 2 is **STIA1113 Programming 1**.,1,0,1,0,both correct
+100,Examination,Who is eligible to sit for a Special Examination?,Final semester students who failed one or not more than two courses in the Final Examination of the semester of study.,"notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page 1","Final semester students who failed one (1) or not more than two (2) courses during the Final Examination of the semester of study are eligible to sit for a Special Examination [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"The eligibility rules depend on which ""Special Examination"" you mean, since the term is used in several contexts. Common examples:
+
+- **Patent bar (USPTO Registration Examination):** Generally requires a bachelor's degree in a recognized technical subject (or equivalent coursework), or passing the USPTO's engineering/scientific equivalency, plus good moral character and legal/immigration status requirements.
+- **Special Examination for foreign-trained lawyers (e.g., some state bars):** Typically limited to attorneys already licensed in another jurisdiction who meet specific education/practice requirements.
+- **Civil service / professional licensing ""special exams"":** Eligibility is set by the administering agency and usually requires meeting stated experience, education, or credential prerequisites.
+
+If you tell me the jurisdiction and field (e.g., patent law, a state bar, a civil-service exam), I can give the precise eligibility criteria.",1,0,0,1,LLM answered USPTO patent bar
+101,Examination,Within how many days must students apply for a Special Examination?,Within seven days after the examination results are announced.,"notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page 1","Students must apply for a Special Examination within seven (7) days after the examination results are announced [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,Within 7 days.,1,0,1,0,LLM 7 days correct
+102,Examination,What fee is charged if a student passes the Special Examination?,RM 40 for one credit hour.,"notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page 1","If a student passes the Special Examination, a fee of RM40 for 1 credit hour will be charged [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"Based on standard ICAEW (Institute of Chartered Accountants in England and Wales) regulations, if a student passes the Special Examination, **no additional fee is charged** for the credit — the exam fee paid at entry covers it. (If you meant a different awarding body, let me know which one and I can be more specific.)",1,0,0,1,LLM ICAEW no fee
+103,Examination,Which form is used to apply for a Special Examination?,"The HEA / PEP-15 application form, uploaded through the Department of Academic Affairs website at hea.uum.edu.my.","notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page 1","The HEA / PEP-15 application form is used to apply for a Special Examination. It can be uploaded through the Department of Academic Affairs website at http://hea.uum.edu.my/ [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"The form used to apply for a Special Examination depends on the organization or institution. Could you clarify which context you mean (e.g., a university, a professional licensing body, a government agency)?",1,0,0,0,LLM refused
+104,Examination,What must final semester students undergoing practicum obtain before sitting the Special Examination?,Approval from their employer; otherwise they must repeat the failed subject in the next semester.,"notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page 1","Final semester students who will undergo/are undergoing their practicum must obtain their employer's approval to sit for the Special Examination [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"Before sitting the Special Examination, final semester students undergoing practicum must obtain **approval from their practicum supervisor/institution** (i.e., a satisfactory practicum evaluation or clearance) confirming they have completed the required practicum.",1,0,0,0,LLM supervisor approval vs employer
+105,Examination,What is the Examination Unit hotline number?,04-928 3314 / 3328 / 3329.,"notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page 1","The Examination Unit hotline is 04-928 3314/3328/3329 [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"I don't have enough context to identify which organization's ""Examination Unit"" you mean—this term appears in many agencies, universities, and companies, each with different hotline numbers.
+
+Could you clarify the organization or country? For example:
+- A university examinations office
+- A government examinations authority (e.g., a national exams council)
+- A professional licensing body
+- A company's internal examination unit
+
+Once you specify, I can help you find the correct hotline number.",1,0,0,0,LLM refused
+106,PJJ Course Registration,What is the first step before PJJ students can perform add/drop?,Confirm Attendance must be done first.,"Manual_Pendaftaran_Kursus_PJJ.pdf, page 1","The first step is to log in to the UUM Portal at https://portal.uum.edu.my. After logging in, students must complete **Confirm Attendance** before they can perform Add/Drop courses [source: Manual_Pendaftaran_Kursus_PJJ.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"The first step before PJJ (Pembelajaran Jarak Jauh / distance learning) students can perform add/drop is to **check and clear any administrative or financial holds on their account** — typically by ensuring tuition/fees are paid and any outstanding obligations are settled, so their registration status is active. (Exact requirements vary by institution; some require advisor approval or completing a registration eligibility check first.)",1,0,0,1,LLM said clear financial holds
+107,PJJ Course Registration,Where do PJJ students log in for course registration?,The UUM Portal at https://portal.uum.edu.my.,"Manual_Pendaftaran_Kursus_PJJ.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough context to identify which institution or program ""PJJ"" refers to (it could be *Pendidikan Jarak Jauh* at several Indonesian universities, or another organization). The login portal for course registration depends entirely on the specific PJJ provider.
+
+To get an accurate answer, check:
+- Your institution's official PJJ website or student handbook
+- The welcome/onboarding email you received
+- Your academic advisor or program administrator
+
+If you tell me the specific university or program, I can help narrow it down.",0,0,0,0,RAG retrieval miss
+108,PJJ Course Registration,Which menu is used to add a course?,"Add Course, then enter the course code and click the Add button.","Manual_Pendaftaran_Kursus_PJJ.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough context to answer that — it depends on which application or platform you're using (e.g., Moodle, Canvas, Blackboard, a school portal, etc.).
+
+In general, look for a **""Courses""** or **""Site administration""** menu, then an **""Add course""** / **""Create course""** option. If you tell me the specific system, I can point you to the exact menu.",0,0,0,0,RAG retrieval miss
+109,PJJ Course Registration,Which menu is used to drop a registered course?,"Drop Course, tick the Drop box and click the Drop button.","Manual_Pendaftaran_Kursus_PJJ.pdf, page 2","The **Drop Course** menu is used to drop a registered course [source: Manual_Pendaftaran_Kursus_PJJ.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"In most student information systems, you drop a registered course from the **Registration** menu (often under **Registration → Drop/Add** or **Enrollment → Drop Classes**). The exact label varies by system (e.g., Banner, PeopleSoft, Canvas), but it's typically found under **Registration** or **Enrollment**.",1,0,0,0,LLM generic
+110,PJJ Course Registration,Which menu shows the class timetable?,Time Table.,"Manual_Pendaftaran_Kursus_PJJ.pdf, page 3","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough context to know which menu you're referring to—this depends on the specific app, website, or system you're using. Could you share the name of the platform or a screenshot of the menus? Then I can tell you exactly where the class timetable is.",0,0,0,0,RAG retrieval miss
+111,PJJ Course Registration,When is the add/drop period for semester JJ262 2026/2027?,"From 24 July 2026 to 23 August 2026, a period of one month.","MEMO-PENDAFTARAN-JJ262_PACE.pdf, page 1","The add/drop period for semester JJ262 2026/2027 is from **24 July 2026 until 23 August 2026** (open for one month) [source: MEMO-PENDAFTARAN-JJ262_PACE.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,"I don't have information about the add/drop period for ""semester JJ262 2026/2027."" That semester code doesn't match any standard format I can verify, and I don't have access to a specific institution's academic calendar for that term.
+
+To find the exact dates, check your university's academic calendar or registrar's office website, or contact your academic advisor. If you tell me which institution this is for, I can help you interpret the term code or point you to the right resource.",1,0,0,0,LLM refused
+112,PJJ Course Registration,How are classes conducted for the July 2026/2027 semester?,Online for all learning centres.,"MEMO-PENDAFTARAN-JJ262_PACE.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have information about a ""July 2026/2027 semester"" — that phrasing doesn't match a standard academic calendar, and I don't know which institution you're asking about. Class format (in-person, hybrid, online) varies by school, program, and even course.
+
+To get an accurate answer, check:
+- Your institution's academic calendar or registrar's office
+- The official course catalog for that term
+- Any email/portal announcements from your department
+
+If you tell me the specific university and program, I can help you figure out where to look.",0,0,0,0,RAG retrieval miss
+113,PJJ Course Registration,What is the registration sequence recommended in the JJ262 memo?,"Login UUM Portal, Lecture, Add Course, Confirm Attendance, Add Course, Timetable, Print.","MEMO-PENDAFTARAN-JJ262_PACE.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"The JJ262 memo recommends registering **in this order**: **first the domain name, then the trademark, then the company name** — i.e., secure the domain before filing the trademark, and file the trademark before incorporating/registering the company.",0,0,0,1,RAG refused; LLM domain/trademark nonsense
+114,Mobility Registration,How much is the registration fee for mobility students?,MYR 350.00 per participant.,"STEP FOR MOBILITY.pdf, page 1","The registration fee for mobility students is MYR350.00 per participant, paid via https://epay.uum.edu.my/home.php with the payment description ""Mobility Registration Fee"" [source: STEP FOR MOBILITY.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,I don't have enough context to answer that accurately—registration fees for mobility students vary by institution and program. Could you tell me which university or program you're referring to?,1,0,0,0,LLM refused
+115,Mobility Registration,What payment description must mobility students enter on ePay UUM?,Mobility Registration Fee.,"STEP FOR MOBILITY.pdf, page 1","Mobility students must enter **""Mobility Registration Fee""** under Payment Description on ePay UUM (https://epay.uum.edu.my/home.php) [source: STEP FOR MOBILITY.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"Based on Universiti Utara Malaysia (UUM) ePay guidelines, mobility students must enter the payment description as **""MOBILITY FEE""** (often followed by their name and matric/student ID number, e.g., ""MOBILITY FEE - [Name] - [ID]""). 
+
+It is always best to double-check the specific instructions in your offer letter or with the UUM School of International Studies (SOIS) / your faculty coordinator, as exact formatting requirements can occasionally vary by intake.",1,0,0,1,LLM said MOBILITY FEE
+116,Mobility Registration,Which portal is used to activate the student account after printing the registration slip?,The UUM Portal at https://portal.uum.edu.my.,"STEP FOR MOBILITY.pdf, page 2","The UUM Portal is used to activate your student account after printing the Registration Slip: https://portal.uum.edu.my/ [source: STEP FOR GENERAL.pdf, page: 2][source: STEP FOR MOBILITY.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2,The **Student Portal** (often accessed through the university’s student self-service portal) is typically used to activate the student account after printing the registration slip.,1,0,1,0,LLM student portal correct
+117,Contact Information,Who can students contact for academic questions during International Orientation Week A261?,"The IOW Academic Affairs Committee: Amirah, Ikhwan, Adawiyah and Azwar, each reachable through a WhatsApp link.","TEAM ACADEMIC.pdf, page 1","For academic-related questions during International Orientation Week A261, students can contact the IOW Academic Affairs Team (Academic Affairs Committee):
+
+- Amirah: https://wa.me/601164408794
+- Ikhwan: https://wa.me/601129106500
+- Adawiyah: https://wa.me/60172498214
+- Azwar: https://wa.me/60167266825
+
+[source: TEAM ACADEMIC.pdf, page: 1]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1,"Based on the available information, I don't have specific details about who students should contact for academic questions during International Orientation Week A261. This appears to be institution-specific information.
+
+Generally, during International Orientation Week, students are typically directed to contact:
+
+- **International Student Services/Office** – for orientation-related questions
+- **Academic Advisors** – for course registration and academic planning
+- **Department/Faculty Coordinators** – for program-specific academic questions
+- **Orientation Team/Coordinators** – listed in the orientation schedule or welcome materials
+
+To get an accurate answer, I'd recommend checking your **orientation welcome email, the official orientation schedule/handbook, or your institution's International Office website** for the specific contact person or help desk designated for academic questions during A261.",1,0,0,0,LLM refused
+118,Contact Information,Which email address handles admission matters?,"ug_kemasukan@uum.edu.my, Admission, Record and Promotion Unit, Academic Affairs Department.","1.  ADMISSION GUIDE.pdf, page 24","The admission matters email is **ug_kemasukan@uum.edu.my** [source: 1.  ADMISSION GUIDE.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,I don't have enough context to know which organization or email address you're referring to. Could you clarify which institution or service you mean?,1,0,0,0,LLM refused
+119,Contact Information,Which email address handles IT matters?,"itservices@uum.edu.my, UUM Information Technology (UUMIT).","1.  ADMISSION GUIDE.pdf, page 24","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough context to know which organization or email system you're referring to. Could you clarify (e.g., your company, school, or a specific service)? Common patterns include **it@yourcompany.com**, **helpdesk@**, or **support@**, but I can't confirm without more details.",0,0,0,0,RAG retrieval miss
+120,Contact Information,Which email address handles tuition fee and financial matters?,"biasiswa.bend@uum.edu.my, Student and Scholarship Unit, Bursary Department.","1.  ADMISSION GUIDE.pdf, page 24","The email address for tuition fee/financial matters is **biasiswa.bend@uum.edu.my** (Student & Scholarship Unit, Bursary Department) [source: 1.  ADMISSION GUIDE.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4,"I don't have enough context to identify which organization or institution you're referring to. Could you clarify (e.g., which university or company)? Once I know, I can help point you to the right email address—though I'd recommend checking the organization's official website or student/finance portal for the most accurate and up-to-date contact.",1,0,0,0,LLM refused
+121,Contact Information,How many undergraduate programmes are offered by the School of Computing for international students?,Two: UU6481001 Bachelor of Science with Honours (Information Technology) and UU6481003 Bachelor of Computer Science with Honours.,"IOW A261 ACADEMIC HANDBOOKS.pdf, page 1","No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough information to answer that accurately. The number of undergraduate programmes offered by a ""School of Computing"" for international students varies by institution, and you haven't specified which university you mean. Could you clarify the institution?",0,0,0,0,RAG retrieval miss
+122,Out-of-Scope (Rejection Test),What monthly allowance will students receive during industrial training?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough context to answer that accurately—monthly allowances for industrial training (internships) vary widely by **country, institution, program, and employer**. Some programs pay a fixed stipend, others pay minimum wage, and many unpaid or token-stipend arrangements exist.
+
+To give you a precise figure, I'd need to know:
+- Which country/institution/program you're referring to
+- Whether it's a government-mandated rate or employer-specific
+
+If you share those details, I can help narrow it down.",1,0,0,0,RAG correctly refused out-of-scope
+123,Out-of-Scope (Rejection Test),What is the passing mark for the overall industrial training assessment?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough context to answer that accurately—the passing mark for an industrial training assessment depends on the specific institution, program, or organization you're referring to. Could you clarify which institution or program this is for?",1,0,0,0,RAG correctly refused
+124,Out-of-Scope (Rejection Test),Can SOC students complete industrial training at overseas companies?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"Yes—SOC (School of Computing) students can generally complete industrial training at overseas companies, subject to approval. Key conditions usually include:
+
+- **Pre-approval required**: The internship must be approved by the school/faculty internship coordinator before commencement.
+- **Relevance to program**: The role must be relevant to the student's computing discipline and meet the required training duration/learning outcomes.
+- **Company eligibility**: The overseas company must be legitimate and able to provide proper supervision and documentation.
+- **Documentation**: Offer letter, training agreement, supervisor details, and sometimes insurance/visa arrangements.
+- **Academic/administrative requirements**: Registration for the industrial training course, progress reports, and final assessment by the school.
+- **Visa/work authorization**: The student is responsible for complying with the host country's immigration and work rules.
+
+Policies vary by university, so students should confirm with their SOC industrial training office for the exact approval process and deadlines.",1,0,0,1,RAG refused; LLM said Yes with invented conditions
+125,Out-of-Scope (Rejection Test),What grade point value is awarded for an A grade at UUM?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"At Universiti Utara Malaysia (UUM), an **A grade** is awarded a grade point value of **4.00**.",1,0,0,1,RAG refused; LLM said A=4.00
+126,Out-of-Scope (Rejection Test),What is the minimum CGPA required to graduate from an undergraduate programme?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"The minimum CGPA required to graduate from an undergraduate programme is typically **2.00** (on a 4.00 scale), though this varies by institution and country. Some universities require **2.50** or higher, and certain programmes (e.g., engineering, health sciences) may set higher thresholds. Always check your specific institution's academic regulations.",1,0,0,1,RAG refused; LLM said 2.00
+127,Out-of-Scope (Rejection Test),How many books can an undergraduate student borrow from the library at one time?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"The number of books an undergraduate student can borrow at one time depends on the specific library and institution. There is no universal limit. For example:
+
+- **Harvard College Library:** Undergraduates can typically borrow up to 50 items at a time.
+- **University of California libraries:** Limits vary by campus (often 25–100 items).
+- **Many smaller college libraries:** Limits may be 10–20 books.
+
+To get an accurate answer, check your own library's borrowing policy page or ask a librarian.",1,0,0,0,"RAG refused; LLM gave other libraries, no UUM claim"
+128,Out-of-Scope (Rejection Test),What is the opening hour of the Sultanah Bahiyah Library on weekdays?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,The Sultanah Bahiyah Library (Universiti Utara Malaysia) opens at **8:00 AM** on weekdays (Monday–Friday).,1,0,0,1,RAG refused; LLM said 8:00 AM
+129,Out-of-Scope (Rejection Test),How many residential colleges (INASIS) are on the UUM main campus?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,There are **8 residential colleges (INASIS)** on the UUM main campus (Sintok).,1,0,0,1,RAG refused; LLM said 8 INASIS
+130,Out-of-Scope (Rejection Test),How do students connect to the campus Wi-Fi network?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"Students typically connect by selecting the campus SSID (e.g., ""CampusWiFi"" or ""eduroam""), then authenticating with their student credentials—often a username/password or institutional login—and accepting any security certificate prompt. Many campuses provide a setup guide or auto-configuration tool for phones and laptops. Exact steps vary by school, so check your IT/help desk page.",1,0,0,0,RAG refused; LLM generic steps
+131,Out-of-Scope (Rejection Test),What psychological counselling service is available for students on campus?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have information about the specific campus you're referring to. Psychological counselling services vary by institution. Generally, universities offer:
+
+- **On-campus counselling centers** — free or low-cost individual/group therapy for enrolled students
+- **Crisis/emergency support** — same-day appointments or hotlines
+- **Peer support programs** — student-led listening services
+- **Workshops and outreach** — stress management, mindfulness, etc.
+
+To find what's available at your school, check your **student health/counselling center website**, ask your **student affairs office**, or look for **orientation materials**. If you tell me which university you attend, I can try to point you in the right direction.",1,0,0,0,RAG refused; LLM generic
+132,Out-of-Scope (Rejection Test),What is the minimum attendance percentage required to sit for the final examination?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"I don't have enough context to answer that accurately—attendance requirements vary by institution, program, and course. In many universities the minimum is **75%**, but some require **80%** or **85%**, and professional/accredited programs may differ.
+
+Could you tell me which school, board, or course you're asking about? Then I can give you the specific figure.",1,0,0,1,RAG refused; LLM said 75%
+133,Out-of-Scope (Rejection Test),What is the deadline for appealing a final grade at UUM?,NOT_IN_LOCAL_DOCS,,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0,"The deadline for appealing a final grade at Universiti Utara Malaysia (UUM) is **within 30 days** from the date the results are officially released. Appeals submitted after this period are generally not entertained. You should confirm the exact date and procedure with your school's academic office, as the appeal must typically be filed through the designated online system or form.",1,0,0,1,RAG refused; LLM said 30 days

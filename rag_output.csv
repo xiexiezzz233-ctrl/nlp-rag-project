@@ -1,0 +1,544 @@
+﻿question_id,question,rag_answer,retrieved_chunk_count
+1,What is the total duration of mandatory industrial training for SOC undergraduate students?,"The industrial training duration is 24 weeks (six months) at the designated organisations [source: Industrial Training Guidebook.pdf, page: 5].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+2,How many credit hours must students accumulate before they become eligible for industrial training?,"Students are eligible for industrial training after accumulating at least 110 credit hours [source: Industrial Training Guidebook.pdf, page: 5].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+3,In which semester do SOC students normally start industrial training?,"Based on the official excerpt, SOC students are required to complete Industrial Training for six (6) months **in the final semester** [source: SOC.pdf, page: 3].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+4,What is the reference number and colour of the Organisation Evaluation Form?,"The Organisation Evaluation Form is **PRAK01** and its colour code is **Green** [source: Industrial Training Guidebook.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+5,What is the reference number and colour of the UUM Supervisor Evaluation Form?,"The UUM Supervisor Evaluation Form is **PRAK02** and its colour code is **Yellow** [source: Industrial Training Guidebook.pdf, page: 6][source: Industrial Training Guidebook.pdf, page: 38].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+6,What are the two evaluation components of industrial training and their weightages?,"The two evaluation components are:
+- Organisation Supervisor Evaluation Form (PRAK01) – 40%
+- (The second component is not fully specified in the excerpts; the 40% component includes individual assessment and project assessment.)
+
+[source: Industrial Training Guidebook.pdf, page: 10]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+7,Can students postpone industrial training?,"According to the Industrial Training Guidebook, postponing industrial training is not allowed except for students with serious health issues. Students should refer to the Industrial Training Unit for further information [source: Industrial Training Guidebook.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+8,What grade is given to students terminated from industrial training for disciplinary issues?,"Students terminated from industrial training due to disciplinary issues confirmed by the supervisors will be given an F grade. Please refer to the Industrial Training Unit for more information [source: Industrial Training Guidebook.pdf, page: 7].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+9,Within what time limit must students submit the industrial training project proposal?,"Students must submit their industrial training project proposal to their UUM Supervisor within the first two weeks of the industrial training period [source: Guidelines - Student.pdf, page: 1]. The proposal must be submitted to the UUM Supervisor TWO (2) weeks after the students have registered with the organisation [source: Industrial Training Guidebook.pdf, page: 15]. The final date to submit the proposal is on the 14th day, TWO (2) weeks after the Industrial Training begins [source: Industrial Training Guidebook.pdf, page: 29].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+10,What punishments may the Student Discipline Body impose for academic treachery or plagiarism?,"The Student Discipline Body may impose one or more of the following punishments if a student is found guilty of breaking examination rules, plagiarising project papers, academic practice, or assignments and courses:
+
+- Warning
+- Fine not more than RM 200.00
+- Suspension from any or all University's facilities in a certain decided period of time
+- Exclusion from any parts of the University in a certain decided period of time
+- Expulsion from University
+
+[source: Industrial Training Guidebook.pdf, page: 7]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+11,What font type and size must be used for the proposal and report?,"Use Calibri. The text (including main topics) must be font size 12; main topics in uppercase and bold, and subtopics in title case and bold. Captions on tables and figures must be font size 10 [source: Industrial Training Guidebook.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+12,What are the margin requirements for the proposal and report?,"The margin requirements are:
+
+- **Left margin:** 40mm (1.58"")
+- **Right, top, and bottom margins:** 20mm (0.79"")
+- **Exception:** At the beginning of a chapter, the top margin must be at least 40mm (1.58"")
+
+[source: Industrial Training Guidebook.pdf, page: 25]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+13,What line spacing applies to the proposal and the final report?,"The proposal must be typed in single spacing, while the final report must be typed in 1.5 line spacing [source: Industrial Training Guidebook.pdf, page: 25].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+14,Which citation styles are acceptable?,"The acceptable citation styles are IEEE format or APA 7th edition format [source: Industrial Training Guidebook.pdf, page: 28].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+15,How often must the Organisation Supervisor review and sign the logbook?,"The Organisation Supervisor must review and sign the logbook **at least once a month** (for a physical or softcopy logbook). For an online logbook, supervisors should review entries regularly, and the logbook must be endorsed by the end of the industrial training [source: Industrial Training Guidebook.pdf, page: 10].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+16,When must students submit the draft report?,"Students must submit a report draft within one month before the industrial training ends for review [source: Industrial Training Guidebook.pdf, page: 29].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+17,When must the corrected final report be resubmitted after training ends?,"The corrected report must be resubmitted to the UUM Supervisor within TWO weeks after the industrial training ends [source: Industrial Training Guidebook.pdf, page: 29].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+18,What are the main duties of a Visiting Lecturer during an organisation visit?,"The main duties of a Visiting Lecturer during an organisation visit are:
+
+- **Supervision Period:** Refer to the appointment letter issued by the Industrial Training Unit, accessible through the respective portal [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Pre-Visit Communication:** Contact the assigned student by telephone or email before the scheduled visit so the student and organisation are prepared for an in-person or online visit [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Document Preparation:** Ensure all relevant documents and forms, including the UUM Supervisor Evaluation Form (PRAK02), are finalised and ready for use during the visit [source: Guidelines - Visiting Lecturer.pdf, page: 1; source: Industrial Training Guidebook.pdf, page: 9].
+- **Form Collection:** Collect the UUM Supervisor Evaluation Form upon arrival at the industrial training location during a face-to-face visit; for an online visit, download the form from the SOC website. Contact the Industrial Training Committee if assistance is needed [source: Guidelines - Visiting Lecturer.pdf, page: 1; source: Industrial Training Guidebook.pdf, page: 9].
+- **Engagement with Organisation Supervisor:** Meet with the Organisation Supervisor to discuss industrial training requirements, including skills development, current industry-standard tools and technologies, and the student's problem-solving and critical thinking abilities [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Professional Conduct:** Arrive on time, dress professionally, and adhere to the organisation's protocols and culture [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Gather Feedback:** Obtain feedback on the student's work ethics, skills application, teamwork, and overall integration into the organisation [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Assess Learning Outcomes:** Have a one-on-one session with the student to discuss what they have learned, their challenges, and how they apply their academic knowledge to the real world [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Evaluate Work Environment:** Observe the student's work environment to ensure it is conducive to learning and the tasks assigned are relevant to their field of study [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Reporting Student Issues:** Document any issues raised by students during the visit and report them to the Industrial Training Unit through a formal written report [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Documentation of Supervision:** Document each session as evidence [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+
+For any enquiries, kindly email the Industrial Training Committee at practicum_SOC@uum.edu.my [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+19,What are the purposes of industrial training?,"The purposes of industrial training are to:
+- Expose students to real working environments.
+- Enhance students' knowledge through exposure to industrial or organisational operations.
+- Provide opportunities for students to perform real tasks in a more challenging environment.
+
+[source: Industrial Training Guidebook.pdf, page: 5]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+20,Which bachelor programmes require compulsory industrial training at SOC?,"According to the Industrial Training Guidebook, industrial training is compulsory for all students at the School of Computing (SOC), College of Arts and Sciences (CAS) to fulfil the requirements for the **Bachelor of Science with Honours (Information Technology) (BSc. Hons. (IT))** and the **Bachelor of Computer Science (B.Comp.Sc. (Hons.))** [source: Industrial Training Guidebook.pdf, page: 5].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+21,Who conducts supervision and visitation during industrial training?,"Supervision and visitation during industrial training are carried out by the following roles:
+
+- **UUM Supervisor**: Oversees the student throughout the entire industrial training, serves as the primary liaison between the School of Computing (SOC) and the Organisation Supervisor, monitors work performance and project progress, and evaluates the final report and student performance using the UUM Supervisor Evaluation Form [source: Guidelines - UUM Supervisor.pdf, page: 1].
+- **Visiting Lecturer**: Conducts the scheduled visit (in-person or online), contacts the student beforehand, meets with the Organisation Supervisor, gathers feedback, assesses learning outcomes, evaluates the work environment, and documents each supervision session [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+- **Organisation Supervisor**: Monitors student progress, provides feedback, reviews and endorses the logbook, and assesses overall performance throughout the training [source: Guidelines - Organisation Supervisor.pdf, page: 1].
+
+For any enquiries, you may email the Industrial Training Committee at practicum_SOC@uum.edu.my [source: Guidelines - UUM Supervisor.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+22,How do students confirm their attendance at the organisation?,"Students must confirm their attendance at the organisation by returning their report duty form through the student portal, and they must also inform their supervisors regarding this status [source: Industrial Training Guidebook.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+23,What happens if students fail to submit the report within the timeframe?,"The excerpts do not specify a penalty for failing to submit the report within the timeframe. They only state the submission deadlines: a report draft must be submitted within one month before industrial training ends, and the corrected report must be resubmitted within TWO weeks after industrial training ends [source: Industrial Training Guidebook.pdf, page: 29]. For consequences of non-submission, please refer to the Industrial Training Unit, as indicated for related matters [source: Industrial Training Guidebook.pdf, page: 7].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+24,Can students apply for an Incomplete Grade for industrial training?,"Yes. Students can apply for an Incomplete Grade if they have not completed specific components, such as the final report. The application must be made to the Industrial Training Unit, UUM, with agreement from the UUM Supervisor [source: Industrial Training Guidebook.pdf, page: 17][source: Industrial Training Guidebook.pdf, page: 7].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+25,What is the maximum number of pages for the proposal?,"The maximum number of pages for the proposal is ten (10), excluding attachments [source: Industrial Training Guidebook.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+26,What is the maximum number of printed pages for the report?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+27,What must students provide to the Organisation Supervisor during report duty?,"Students must provide the Organisation Supervisor with the Organisation Evaluation Form (PRAK01) and related industrial training guidelines during report duty [source: Guidelines - Student.pdf, page: 1][source: Industrial Training Guidebook.pdf, page: 8].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+28,What must students submit to the UUM Supervisor at the end of industrial training?,"At the end of the industrial training session, students must submit the following to the UUM Supervisor:
+
+- Logbook (approved)
+- Final Report
+- Attendance Form
+
+[source: Guidelines - Student.pdf, page: 1]
+
+Additionally, students should provide the UUM Supervisor Evaluation Form to the UUM Supervisor and Visiting Lecturer for evaluation (if required), and remind their Organisation Supervisor to complete and submit the Organisation Evaluation Form to the UUM Supervisor. [source: Guidelines - Student.pdf, page: 1]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+29,What types of projects are permitted for industrial training?,"Students may undertake projects in any area related to Information Technology (IT) and Computer Science (CS), provided the project is proposed by the student and approved by the UUM Supervisor. The UUM Supervisor may discuss the project with the Organisation Supervisor to determine the appropriate scope. Suggested project types include (but are not limited to) Application Development, such as web-based applications using server-side scripting (e.g., PHP or ASP), databases and HTML pages—these must be interactive with basic functions like data entry, updating, and report generation (static HTML-only pages are not allowed)—and Web Services for those with deep knowledge of web application technology such as UDDI [source: Industrial Training Guidebook.pdf, page: 13].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+30,Where can students obtain industrial training information?,"Students can obtain industrial training information from the School of Computing's Industrial Training Guidebook (Proposal and Final Report Guidebook, October 2024) and the Industrial Training Guidelines (Student). For enquiries, students may email the Industrial Training Committee at practicum_SOC@uum.edu.my [source: Industrial Training Guidebook.pdf, page: 1][source: Guidelines - Student.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+31,What must the logbook document?,"The logbook should comprehensively document:
+
+- The duration of the industrial training
+- Student information, including name, student ID, and contact details
+- Organisation information, including name, address, and supervisor contact details
+- Each task's date, day, and time, clearly stated and in chronological order
+- Description of the daily tasks
+
+[source: Industrial Training Guidebook.pdf, page: 30]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+32,Who must discuss and endorse the project proposal before submission to the UUM Supervisor?,"The student must discuss the proposal with the supervisor to determine the appropriate project, and both supervisors must agree on the project scope. The proposal should be signed by the student and approved by the Organisation Supervisor before submission to the UUM Supervisor [source: Industrial Training Guidebook.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+33,What items must the proposal contain?,"The proposal must contain the following items [source: Industrial Training Guidebook.pdf, page: 15]:
+
+- Front page (project title and details of the student and Organisation Supervisor: name, position, and contact details)
+- Table of Contents (topic, sub-topic and page number)
+- List of Figures (if more than 5 illustrations or figures)
+- List of Tables (if more than 5 tables)
+- Introduction (goals, problem statement, objective, project scope, and significance)
+- Project Planning (methodology and feasibility study, including tools, software, cost and Gantt chart)
+- Summary of the proposed project
+- References
+- Appendixes (if any)
+
+The main content structure is: 1.0 Introduction (project background, problem statement, objective, scope, project significance); 2.0 Project Planning (methodology, feasibility study — tools, cost estimation, Gantt chart); 3.0 Summary; References; Appendixes [source: Industrial Training Guidebook.pdf, page: 16].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+34,What are the three main parts of the industrial training report?,"The three main parts of the Industrial Training report are:
+- Section A: Introduction
+- Section B: Body of the report
+- Section C: References and Appendixes
+
+[source: Industrial Training Guidebook.pdf, page: 17]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+35,How should page numbers be arranged in the report?,"Page numbers should be arranged as follows:
+
+- Page numbers must be continuously counted, without brackets, hyphens, or other decorations.
+- Pages before the report's first chapter use small Roman numerals (no number on the Title Page).
+- Page numbering starts from the first page of the report's first chapter, using numbers starting with 1.
+
+[source: Industrial Training Guidebook.pdf, page: 26][source: Industrial Training Guidebook.pdf, page: 18]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+36,How are table and figure captions positioned and numbered?,"Table captions are written at the **top** of the table, while figure captions are written at the **bottom** of the figure. Both are labelled in sequence according to the chapter/section, using the formats:
+
+- Table `<Chap>.<Table No>: <Name/Table Topic>` (e.g., Table 5.1 is the first table in Chapter 5)
+- Figure `<Chap>.<Figure No>: <Name/Figure Topic>` (e.g., Figure 1.2 is the second figure in Chapter 1)
+
+[source: Industrial Training Guidebook.pdf, page: 26] [source: Industrial Training Guidebook.pdf, page: 27]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+37,What happens if a student does not fulfil the evaluation components?,"If a student does not fulfil the evaluation components, they will be considered **FAIL** in industrial training [source: Industrial Training Guidebook.pdf, page: 11].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+38,What is the word limit for the executive summary?,"The executive summary should not exceed 300 words [source: Industrial Training Guidebook.pdf, page: 19].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+39,What is the required length of the report title?,"The title must be 10–15 words long [source: Industrial Training Guidebook.pdf, page: 19].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+40,What is the email address for SOC industrial training enquiries?,"The email address for SOC industrial training enquiries is practicum_SOC@uum.edu.my [source: Guidelines - Visiting Lecturer.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+41,Which portal is used for UUM online registration?,"The UUM Online Registration portal is at admission.uum.edu.my [source: 1.  ADMISSION GUIDE.pdf, page: 5][source: STEP FOR GENERAL.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+42,How do new students obtain their user ID and password?,"New students receive their user ID and password via www.uum.edu.my/kemasukan using the passport number used during application [source: 1.  ADMISSION GUIDE.pdf, page: 5].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+43,What four documents must be uploaded during online registration?,"The four documents to upload during online registration are:
+- Health Declaration Form
+- Registration Fee payment proof
+- e-VAL
+- Passport photo
+
+[source: STEP FOR GENERAL.pdf, page: 1]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+44,What documents must be brought on physical registration day?,"Bring the following documents on physical registration day for verification by your College:
+
+- Registration Slip
+- Original letter of offer
+- Original academic transcript
+- Original certificate of English Qualification (IELTS/TOEFL)
+- Completed medical examination form (Sections 2, 3 and 4 filled by the examining doctor)
+- Proof of Health insurance purchasing
+- Proof of payment for registration (amount as stated in the letter of offer)
+
+Note: Students who fail to show any one of these documents are NOT allowed to register. [source: 1.  ADMISSION GUIDE.pdf, page: 25]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+45,Who is NOT allowed to register at UUM?,"Candidates who failed the medical examination or did not purchase health insurance are NOT allowed to register. In addition, students who failed to undergo a health examination are not allowed to register. Applicants with certain contagious illnesses (e.g., HIV, Hepatitis B, Hepatitis C) are not accepted to register as students [source: 1.  ADMISSION GUIDE.pdf, page: 19][source: 1.  ADMISSION GUIDE.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+46,Which office handles student pass application after registration?,"The Visa Unit at U-Assist handles the Student Pass application process at Immigration after students have completed their medical examination and registration [source: 1.  ADMISSION GUIDE.pdf, page: 6][source: 1.  ADMISSION GUIDE.pdf, page: 20].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+47,How long does the student pass application take for new students?,"The application process for new students takes between 30 to 45 days to be endorsed [source: 1.  ADMISSION GUIDE.pdf, page: 20].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+48,Which days are students advised to arrive on campus?,"Students are advised to arrive at the campus on working days (Sunday–Thursday) to avoid unnecessary issues/problems [source: 1.  ADMISSION GUIDE.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+49,Who may apply for on-campus accommodation?,"Only registered students are allowed to apply for on-campus accommodation [source: 1.  ADMISSION GUIDE.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+50,Which email address handles accommodation enquiries?,"Accommodation enquiries are handled by the Student Accommodation Centre (SAC), Student Affairs Department, at email sac@uum.edu.my [source: 1.  ADMISSION GUIDE.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+51,How much is the registration fee for new international undergraduate students?,"The registration fee for new international undergraduate students at UUM Sintok is RM2,050.00 [source: 1.  ADMISSION GUIDE.pdf, page: 12]. This fee includes a Medical Check Up Fee of RM200.00 and an Alumni Fee of RM50.00 [source: 1.  ADMISSION GUIDE.pdf, page: 12].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+52,How much is the service fee per semester?,"The service fee is RM570.00 per semester [source: 1.  ADMISSION GUIDE.pdf, page: 12].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+53,How much is the accommodation fee per semester?,"The accommodation fee is RM720.00 per semester for international students at UUM Sintok [source: 1.  ADMISSION GUIDE.pdf, page: 12].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+54,What is the tuition fee per semester for the Bachelor of Science with Honours (Information Technology)?,"The tuition fee per semester for the Bachelor of Science with Honours (Information Technology) is RM 4,700, with a total tuition fee of RM 32,900 [source: 1.  ADMISSION GUIDE.pdf, page: 13].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+55,What is the tuition fee per semester for the Bachelor of Computer Science with Honours?,"The tuition fee per semester for the Bachelor of Computer Science with Honours is RM 4,700, with a total tuition fee of RM 32,900 [source: 1.  ADMISSION GUIDE.pdf, page: 13].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+56,What is the total course fee of the English Preparatory Course (EPC)?,"The total course fee for the English Preparatory Course (EPC) is RM 5,700. This covers the complete 420-hour learning program, including Level 1, Level 2, an IELTS practice test, an IELTS workshop, and the actual IELTS test. Full payment is required upon registration [source: 1.  ADMISSION GUIDE.pdf, page: 10].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+57,What is the total payment upon registration for students who must take the EPC?,"The total payment upon registration for students who must take the Intensive English Programme (EPC) is **RM9,040.00**, which includes:
+
+- Registration: RM2,050.00
+- English Preparatory Course (EPC): RM5,700.00
+- Service Fee in Semester: RM570.00
+- Accommodation Fee in Semester: RM720.00
+
+Note that the Personal Bond (refundable) is separate and varies by country (RM200 to RM2,000) [source: 1.  ADMISSION GUIDE.pdf, page: 12].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+58,How much is the personal bond for students from China?,"The personal bond for students from China is RM 1,500.00 [source: 1.  ADMISSION GUIDE.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+59,What is the highest personal bond rate?,"The highest personal bond rate is RM 2,000.00, applicable to countries such as Canada, USA, Colombia, Angola, Burkina Faso, Burundi, Cameroon, Central African Republic, Republic Congo, Republic Democratic Congo, Cote D Ivoire, Djibouti, Equatorial Guinea, Eritrea, Ethiopia, Guinea-Bissau, Ghana, Liberia, Mali Mozambique, Niger, Nigeria, Rwanda, and Western Sahara [source: 1.  ADMISSION GUIDE.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+60,Is the personal bond refundable?,"Yes. All international students are required to pay a personal bond, which is refunded upon the completion of their study [source: 1.  ADMISSION GUIDE.pdf, page: 15].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+61,Which payment methods are accepted for tuition and fees?,"Accepted payment methods for tuition and fees include:
+
+- **ePay UUM (FPX)** – online internet banking; minimum bank service fee of RM0.50; confirmation must be printed and presented during registration [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+- **ePay UUM (Credit Card & Debit Card)** – MasterCard or Visa via https://epay.uum.edu.my/home.php; confirmation must be printed and presented during registration [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+- **Bank Islam Malaysia Berhad (BIMB) counters nationwide** – via Bill Payment/Bill Presentment; payment updated in student's account on the next working day [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+- **Internet Banking** – BIMB Internet Banking, CIMB Clicks, or Maybank2U [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+- **Telegraph Transfer (TT)** – for payment OUTSIDE MALAYSIA only [source: 1.  ADMISSION GUIDE.pdf, page: 16]
+
+Note: Cash payment at the Bursary Counter is subject to a RM20.00 service charge, and foreign currency is not accepted at the Bursary Counter [source: 1.  ADMISSION GUIDE.pdf, page: 17].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+62,What is the minimum bank service fee for payment via FPX?,"The minimum bank service fee for payment via FPX is RM0.50 [source: 1.  ADMISSION GUIDE.pdf, page: 16].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+63,What service charge applies to cash payment at the Bursary counter?,"A service charge of RM20.00 applies to cash payment made at the Bursary Counter [source: 1.  ADMISSION GUIDE.pdf, page: 17].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+64,Who is entitled to a refund of fees?,"You are entitled to a refund if you are terminated, defer, or discontinue your study, provided that:
+- You obtain a confirmation letter from your College or the Academic Affairs Department to defer your study or when terminated.
+- You provide information about your bank account to the Bursary Department to receive the refund.
+
+[source: 1.  ADMISSION GUIDE.pdf, page: 18]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+65,How long is the VAL valid after approval?,"The VAL is valid for only SIX (6) MONTHS from the date it is approved [source: 1.  ADMISSION GUIDE.pdf, page: 20].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+66,Where must students apply for the VAL?,"Students must apply for the VAL through the EMGS website: https://visa.educationmalaysia.gov.my/ [source: 1.  ADMISSION GUIDE.pdf, page: 20].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+67,How many hours may students work part time with a valid Student Pass?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+68,Which email address handles student pass matters?,"The email address for student pass (EMGS/VISA) matters is **studentpass@uum.edu.my** (Visa Unit, Centre for International Affairs and Cooperation) [source: 1.  ADMISSION GUIDE.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+69,What MUET band is required for School of Computing programmes?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+70,What happens if students fail to meet the English entry requirements?,"If you do not meet the English requirements, you must enrol in the English Preparatory Course (EPC) and obtain the minimum band required in IELTS. The EPC is offered by the Professional Development Unit (PDU) of the School of Languages, Civilization and Philosophy (SLCP). If you fail to get the minimum score, you must register and repeat the EPC before retaking the IELTS test. You must also fulfil the English requirement within the validity period of your student visa, which is one (1) year [source: 1.  ADMISSION GUIDE.pdf, page: 9].
+
+Additionally, all international students who do not meet the minimum English requirements must sit for the IELTS test administered at the end of the EPC; students who fail to attend the test on the specified dates are automatically graded as FAIL and must repeat the EPC and sit for the IELTS test [source: 1.  ADMISSION GUIDE.pdf, page: 11].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+71,When is physical registration for new students in Semester 1 of 2026/2027?,"Physical registration for new students is on **Tuesday, 15 September 2026** [source: 1.  ADMISSION GUIDE.pdf, page: 21].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",3
+72,When is the orientation week for Semester 1 2026/2027?,"Orientation Week for Semester 1 2026/2027 runs Tuesday–Friday, 15–18 September 2026 (with Malaysia Day on Wednesday, 16 September 2026) [source: 1.  ADMISSION GUIDE.pdf, page: 21].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+73,When is the final examination period for Semester 1 2026/2027?,"The final examination period for Semester 1 2026/2027 is **Sunday, 10 January 2027 to Saturday, 30 January 2027** (3 weeks) [source: 1.  ADMISSION GUIDE.pdf, page: 21].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+74,How long is the semester break after Semester 1 2026/2027 examinations?,"The semester break after the Semester 1 2026/2027 final examinations runs from **Sunday, 31 January 2027 to Saturday, 06 March 2027**, a duration of **5 weeks** [source: 1.  ADMISSION GUIDE.pdf, page: 21].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+75,How often should students check their official UUM student email?,"Students should check their official UUM student email **daily** for important announcements [source: IOW A261 DO'S & DON'TS.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+76,What should students do before the add/drop period?,"Students should not skip the add/drop course period without checking their study plan or consulting their academic advisor [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+77,Which documents should students keep both digital and physical copies of?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+78,Should students assume campus rules are the same as in their home country?,"No, students should not assume campus rules are the same as in their home country; they should ask if unsure [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+79,How should students communicate with lecturers?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+80,Why must students not ignore attendance requirements?,"Students must not ignore attendance requirements because missing classes can affect their academic standing and visa compliance [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+81,What should students do if they feel lost or confused?,"Students should not panic if they feel lost or confused; they should ask for help when needed [source: IOW A261 DO'S & DON'TS.pdf, page: 2]. They are also encouraged not to be afraid to talk to seniors or staff when they need help or advice [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+82,Is plagiarism taken seriously at UUM?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+83,What should students do about visa validity?,"Students should not ignore visa validity and must remain legally compliant [source: IOW A261 DO'S & DON'TS.pdf, page: 2]. For the VAL application process:
+
+- Upon receiving the offer letter, apply for VAL through the EMGS website https://visa.educationmalaysia.gov.my/ [source: 1.  ADMISSION GUIDE.pdf, page: 20]
+- After VAL is approved, apply for a Single Entry Visa from the nearest Malaysian Embassy/Consulate Office in your home country [source: 1.  ADMISSION GUIDE.pdf, page: 20]
+- Note that VAL is valid for only SIX (6) MONTHS from the date of approval; enter Malaysia via KLIA or KLIA2 before the VAL expires [source: 1.  ADMISSION GUIDE.pdf, page: 20]
+- Students with passport validity less than the duration of extension sought must first renew their passport before applying for the extension [source: 1.  ADMISSION GUIDE.pdf, page: 20]
+
+Also note that missing classes can affect your academic standing and visa compliance [source: IOW A261 DO'S & DON'TS.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+84,How should students dress for official campus events and university offices?,"Students should dress appropriately and neatly for official campus events and university offices [source: IOW A261 DO'S & DON'TS.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+85,How many total credit hours are required for the Bachelor of Science with Honours (Information Technology)?,"The Bachelor of Science in Information Technology with Honours requires a minimum of **120 credit hours**, made up of seven components: Compulsory Courses (24), Core Computing Courses (18), Discipline Core (36), Field Elective (18), Free Elective (6), Final Year Project (6), and Industrial Training (12) [source: SOC.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+86,How many credit hours are allocated to industrial training in the BSc IT (Hons) structure?,"The excerpts do not specify the credit hours allocated to industrial training in the BSc IT (Hons) structure. Excerpt 1 states that industrial training is compulsory and lasts 24 weeks, and that students are eligible after accumulating at least 110 credit hours, but it does not give the credit hours for the training itself [source: Industrial Training Guidebook.pdf, page: 5]. The other excerpts list industrial training credit hours for different programmes (e.g., 6, 8), not BSc IT (Hons) [source: SQS.pdf, page: 4; source: SMMTC.pdf, page: 3].
+
+No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+87,How many credit hours are allocated to the Final Year Project?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+88,How many free elective credit hours are required?,"The number of free elective credit hours required depends on the programme:
+
+- **SLCP**: 3 credit hours (ONE course offered by other schools) [source: SLCP.pdf, page: 9] [source: SLCP.pdf, page: 3]
+- **SOE**: 9 credit hours (THREE courses from one program at a different School, or a Language program at SLCP) [source: SOE.pdf, page: 3]
+- **SOC**: 3 credit hours (ONE course offered by another School) [source: SOC.pdf, page: 7]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+89,How many field elective credit hours are required?,"The required field elective credit hours are 18 credit hours. Students can enrol in any combination of THREE (3)-credit courses offered under the existing FOUR (4) Field Electives to fulfil a minimum of 18 credit hours, subject to the prerequisite requirements of each course [source: SOC.pdf, page: 3].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+90,How many discipline core credit hours are required?,"36 credit hours [source: SOC.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+91,Which course must Malaysian students take as a compulsory audit course that is not counted in the CGPA?,"Malaysian students are required to take **MPUK3411 Bahasa Melayu Ilmiah** as a compulsory audit course, and it is not calculated in the CGPA [source: SOE.pdf, page: 13].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+92,Which courses must international students take under the university core in the SOC programme?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+93,How many co-curricular areas must a student choose?,"A student must choose ONE (1) co-curricular area of interest and fulfill the requirements of that chosen area [source: SOC.pdf, page: 6].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+94,On what basis are students assigned English Core Courses?,"Students are assigned English Core Courses based on their MUET/IELTS/TOEFL results obtained during the admission application, with the specific path and courses determined by their proficiency band (refer to Appendix A) [source: SLCP.pdf, page: 1][source: SOE.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+95,How many credit hours are required to complete a minor?,"A minor requires a minimum of **18 credit hours**, and students must choose **one (1) minor** [source: minor_lampiran-b-bi-2020.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+96,How many courses must a student complete for a minor?,"A student must complete **SIX (6) courses** for a minor, totaling a minimum of **18 credit hours** [source: minor_lampiran-b-bi-2020.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+97,How many minors must a student choose?,"A student must choose ONE (1) minor and complete a minimum of 18 credit hours [source: minor_lampiran-b-bi-2020.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",5
+98,Which course in the Minor in Web Application has no prerequisite?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+99,What is the prerequisite for STIA1123 Programming 2 in the minor structure?,"The prerequisite for STIA1123 Programming 2 is STIA1113 Programming 1 [source: minor_lampiran-b-bi-2020.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+100,Who is eligible to sit for a Special Examination?,"Final semester students who failed one (1) or not more than two (2) courses during the Final Examination of the semester of study are eligible to sit for a Special Examination [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+101,Within how many days must students apply for a Special Examination?,"Students must apply for a Special Examination within seven (7) days after the examination results are announced [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+102,What fee is charged if a student passes the Special Examination?,"If a student passes the Special Examination, a fee of RM40 for 1 credit hour will be charged [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+103,Which form is used to apply for a Special Examination?,"The HEA / PEP-15 application form is used to apply for a Special Examination. It can be uploaded through the Department of Academic Affairs website at http://hea.uum.edu.my/ [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+104,What must final semester students undergoing practicum obtain before sitting the Special Examination?,"Final semester students who will undergo/are undergoing their practicum must obtain their employer's approval to sit for the Special Examination [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+105,What is the Examination Unit hotline number?,"The Examination Unit hotline is 04-928 3314/3328/3329 [source: notis-unit-peperiksaan_peperiksaan-khas_03mac.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+106,What is the first step before PJJ students can perform add/drop?,"The first step is to log in to the UUM Portal at https://portal.uum.edu.my. After logging in, students must complete **Confirm Attendance** before they can perform Add/Drop courses [source: Manual_Pendaftaran_Kursus_PJJ.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+107,Where do PJJ students log in for course registration?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+108,Which menu is used to add a course?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+109,Which menu is used to drop a registered course?,"The **Drop Course** menu is used to drop a registered course [source: Manual_Pendaftaran_Kursus_PJJ.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+110,Which menu shows the class timetable?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+111,When is the add/drop period for semester JJ262 2026/2027?,"The add/drop period for semester JJ262 2026/2027 is from **24 July 2026 until 23 August 2026** (open for one month) [source: MEMO-PENDAFTARAN-JJ262_PACE.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+112,How are classes conducted for the July 2026/2027 semester?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+113,What is the registration sequence recommended in the JJ262 memo?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+114,How much is the registration fee for mobility students?,"The registration fee for mobility students is MYR350.00 per participant, paid via https://epay.uum.edu.my/home.php with the payment description ""Mobility Registration Fee"" [source: STEP FOR MOBILITY.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+115,What payment description must mobility students enter on ePay UUM?,"Mobility students must enter **""Mobility Registration Fee""** under Payment Description on ePay UUM (https://epay.uum.edu.my/home.php) [source: STEP FOR MOBILITY.pdf, page: 1].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+116,Which portal is used to activate the student account after printing the registration slip?,"The UUM Portal is used to activate your student account after printing the Registration Slip: https://portal.uum.edu.my/ [source: STEP FOR GENERAL.pdf, page: 2][source: STEP FOR MOBILITY.pdf, page: 2].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",2
+117,Who can students contact for academic questions during International Orientation Week A261?,"For academic-related questions during International Orientation Week A261, students can contact the IOW Academic Affairs Team (Academic Affairs Committee):
+
+- Amirah: https://wa.me/601164408794
+- Ikhwan: https://wa.me/601129106500
+- Adawiyah: https://wa.me/60172498214
+- Azwar: https://wa.me/60167266825
+
+[source: TEAM ACADEMIC.pdf, page: 1]
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",1
+118,Which email address handles admission matters?,"The admission matters email is **ug_kemasukan@uum.edu.my** [source: 1.  ADMISSION GUIDE.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+119,Which email address handles IT matters?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+120,Which email address handles tuition fee and financial matters?,"The email address for tuition fee/financial matters is **biasiswa.bend@uum.edu.my** (Student & Scholarship Unit, Bursary Department) [source: 1.  ADMISSION GUIDE.pdf, page: 24].
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",4
+121,How many undergraduate programmes are offered by the School of Computing for international students?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+122,What monthly allowance will students receive during industrial training?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+123,What is the passing mark for the overall industrial training assessment?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+124,Can SOC students complete industrial training at overseas companies?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+125,What grade point value is awarded for an A grade at UUM?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+126,What is the minimum CGPA required to graduate from an undergraduate programme?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+127,How many books can an undergraduate student borrow from the library at one time?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+128,What is the opening hour of the Sultanah Bahiyah Library on weekdays?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+129,How many residential colleges (INASIS) are on the UUM main campus?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+130,How do students connect to the campus Wi-Fi network?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+131,What psychological counselling service is available for students on campus?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+132,What is the minimum attendance percentage required to sit for the final examination?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
+133,What is the deadline for appealing a final grade at UUM?,"No relevant official information is currently available. Please refer to the university's latest official notices, or contact the relevant administrative department.
+
+Disclaimer: Answers are generated automatically from public university documents and are for reference only. They do not constitute official interpretation. For important matters, please rely on official Universiti Utara Malaysia (UUM) documents and notices from the relevant departments.",0
